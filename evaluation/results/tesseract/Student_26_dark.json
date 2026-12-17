@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_26",
+  "original_image_id": "91a8e0ccb4f800a7",
+  "condition": "dark",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "~ nw ee Ph\n\nLittle OY No au lo cov're lalio\n\ndevo\n\nVasa 1 14 91\nEGY $$jon\n\nhandor forest\n\nbow $ tim\n\n\\\nSTOnce\n\nLeva\nTw n\n\nfant oa\n\nes 2 & oO ef & Fe S\n\nMea\nGa yea nium ber\n\nAi Goo hong,\n\nc. feature selection\nB. veqressiom\nc. time series\np Db. Log ists? xe4\n\n@ porva.rn eter 5 of\n\ne550\n\nMC algorit hyn Comedel Varia bles)\n\nA. Tree\n\ndrogena\\\n\nbp ve (C1, Fm)\n\nC. Playgi™ pots\n\nLage Z of &",
+  "processing_duration_ms": 3321,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4625842696629213,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:47:05.633356Z",
+  "language": "en"
+}

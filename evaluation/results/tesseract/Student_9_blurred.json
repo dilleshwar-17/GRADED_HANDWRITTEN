@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_9",
+  "original_image_id": "3bea8ea127a6184f",
+  "condition": "blurred",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "2 Supervised Learing 1S machine ber Learing Mat nee to tae lable\n\ndora. they ove jake Vraviakte (omemiere 09 Me InPus and return as tre\n\nbaeqes |\n\n2A} OM model M1, we Got BF% accuvacy For srainning dakwe+ but\n\nwith esting data TH provice aonty %0°r 50 te TS men HS Model\nws Accuracy for praMiny om A gov fe3sting dotases Ts moy Nave hui Vol\nor any outker data,\n\n+0 °\n23) Regression Analysds is me Woy +o ahrysr me Predict Outcone OF\n\nresuse gtier we made Repression, @\n\n25] +WO Masor aPPliicution of Aaa Science\n— Foce recongition\n=~ larqguohe Te CNA Hon\n\nZ Structured data iS ye cote ar have Wed-Structur or wer\n\nFormate, on the opher Nand Pre Semi- Structured Ts Me data Mod\n\n. . er Formate @xs+ on data,\nNox WEl~Stvuct yet , 1S SHI Nove oF ormate h\n\n2t| inother to Find oulier im data: we Yove Serverar herd but one\n\naPPvoche }o Fina oudilion is +o use cross -Validaton ,\n\nPato Pre-Pro cessing 2 is RE Procen +o Validave Aaa +o MAKE sure hay\n\ndato Bedore Processing 1 Clean, OrangRe, goes't Nave nut Volwe ond\n\nWelt formate women fo trame inte Mosel,\n\n4/2",
+  "processing_duration_ms": 4798,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5427722772277227,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:42:26.195106Z",
+  "language": "en"
+}

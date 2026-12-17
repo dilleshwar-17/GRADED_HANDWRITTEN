@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_16",
+  "original_image_id": "5844fcf7eddefa1e",
+  "condition": "skewed",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "1. Dd\nC\n\nA\n8\n®\n&\ni)\n2\n9\n\n\\o.\n\n&\nco\n13. &\nG\n\n8\n6. ¢\n7. &\nIo\nlg. ®\nte ised leormning is O machine Leorning oleprith\n7 ae we ge Lobeled data os input and expect\nwie\n\noutput os prediclion we wont.\n\nh) tokal 3\n\n————————",
+  "processing_duration_ms": 2668,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.6127118644067796,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:44:20.007414Z",
+  "language": "en"
+}

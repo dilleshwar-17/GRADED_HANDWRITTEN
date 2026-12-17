@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_36",
+  "original_image_id": "c59941898efb48c4",
+  "condition": "blurred",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "=\ns\nA\n$\nuv\n\nLee. Ad. D\no\\e 12. 8\n3. OD J2. A\nCede AY, ©&\nSee ASS ay\nCes Bs IG.\n% @ 4. 8\n$. yh ie C\n3. > AS. €\n46. B 20.\n\nOL Supervised Leow wing RS cah type of machyne leaening where wer\nWee \\aloeled data ngur nprttedt wrthe depenclency ey th ordey “be\nond the ouput. There as fecicher that ely which bail tig lf\n\nSe thpedted and ubich clade 8 nof, Example thelucles: decisron trees,\n\n29. A medel M4 gw 29% £ accuracy Ay tratoing dedase}\n\nQnel rf give 30% of accu ely or testing dcela se |\nCommen) on Medle/ My .\n\nie\nlarning cletasef hay PPP Ipod Values\n\ncana 12\nIng olataset bres missing in pod se\nSA\n\npage- 4",
+  "processing_duration_ms": 4684,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4441481481481482,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:50:11.574424Z",
+  "language": "en"
+}

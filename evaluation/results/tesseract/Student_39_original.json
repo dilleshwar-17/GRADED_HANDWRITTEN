@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_39",
+  "original_image_id": "cd5ec359b2254fe4",
+  "condition": "original",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Pot eva &\n\nx\n\ne Of\n\nCo\n\naga Sbhsesruvot=\n\nS)\n2\n\nc=)\n>\n\nWy. Cc\n\nis. D\n\n{e.c\n\nKe\nec\n3.8\n\nao. C",
+  "processing_duration_ms": 3005,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.45,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:50:58.621231Z",
+  "language": "en"
+}

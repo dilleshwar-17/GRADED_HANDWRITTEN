@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_30",
+  "original_image_id": "a64e1e6890fc46e4",
+  "condition": "combined",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "{2).\n\n13)\n\n1§).\n\n16).\n\n(9.\n\n30)\n\n91).\n\n27).\n\niS) Sep OBY\n\nbe no sea\n\nA\nc\nSupervised lecwning wS mode! that tramecl wth\n\nlabel clata anol it sp used to preltt the outpat\nfor te givin mp? .\n\nWe ca Cmd ott, an oultirer Mm phe clea}\na\n\nclossiFy the data aryl Pome oul pry lk\nCreve 7\n\nove a ON OUdlrer.\n\nm4",
+  "processing_duration_ms": 3269,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4928358208955224,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:48:27.093830Z",
+  "language": "en"
+}

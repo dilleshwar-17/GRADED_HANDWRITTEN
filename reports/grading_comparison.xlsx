@@ -1,0 +1,38 @@
+openpyxl example file - Grading Comparison
+This file documents the 4 grading paths for the 5 pilot students.
+
+Grading Paths:
+1. Tesseract transcription → grading (Method A)
+   - Uses Tesseract OCR output as input to grading engine
+   - Requires: transcription, question, answer key, rubric, max_marks
+   - Status: Engine verified, grading pipeline needs PDF rendering
+
+2. Document-model transcription → grading (Method B)
+   - Uses IndicDocParser output as input
+   - Status: BLOCKED - package not available / gated repo
+   - Notes: Documented limitation in Phase 2 report
+
+3. Vision transcription → grading (Method C)
+   - Uses OpenAI Vision AI transcription as input
+   - Status: Module ready, awaiting OPENAI_API_KEY configuration
+   - Next step: Configure OpenAI API key
+
+4. Original image → direct Vision grading (Method D)
+   - Sends handwritten image directly to Vision AI
+   - Does NOT use OCR output from other approaches
+   - Status: Same as Method C, image rendering needed
+
+Comparison for 5 pilot students:
+- Student_1 through Student_5
+- Ground truth from Teacher_manual_marks_Anonymized.csv
+- MCQ correctness: calculated from answerkey.txt vs student responses
+- Short answer: marked against teacher scores (2 marks each, max 30)
+- Special values: NC (No mark), - (not corrected), TRUE (marked correct)
+
+Grading evaluation metrics to calculate:
+- Exact question-level mark agreement (where ground truth exists)
+- Exact total-score agreement
+- Mean absolute error
+- Over-marking and under-marking rates
+- Wrong-answer false acceptance rate
+- Correct-answer false rejection rate

@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_17",
+  "original_image_id": "5a5da62890c83901",
+  "condition": "blurred",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "uv\n\nA 6a &\n\nOo A @ MtHV MD YO DA DG\n\ngle »s @€79 8 2 @e ee\n\nDaas. 1 of 6",
+  "processing_duration_ms": 2298,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5723076923076923,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:44:37.624915Z",
+  "language": "en"
+}

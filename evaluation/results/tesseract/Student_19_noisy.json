@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_19",
+  "original_image_id": "5c673b9847d2427a",
+  "condition": "noisy",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Answer oll Question\n\ness 8\n2h QC\na.A a.%\nfie th te\ns & SB\naS Ie.c\n1. fk i7.4\nSe oc\ng. & 19. ®\njo.B a0.\n\nAnswer all Qoestion\nQI. Goperussed Learnmna is Yhe Machine Laearning agorithn\ntr whidn datas 1 labed\\ for Yhe model co thal rt hae\nhas the baxgch be predic .\na9. Mode Mh. seam 40 be overtrtte| Yrals dhe reason\nYrok ts o wool 1N predict the data on he darn sot\nWpuever st'S so poorly prea ret What Prey Mawen't Frain\nrahtes cS nok good foy veal te predrefroy,\nQD. Rearasion analysrs rs phe Process at Chea Sing\nand Ped ocing Lhe Feature rt the dataset so Ura} rt\n\ncan Terence phe accuracy of Ye ML nod eI. 1/\naN",
+  "processing_duration_ms": 4306,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5270895522388059,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:45:18.033510Z",
+  "language": "en"
+}

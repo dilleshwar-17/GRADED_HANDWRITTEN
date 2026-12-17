@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_30",
+  "original_image_id": "a64e1e6890fc46e4",
+  "condition": "original",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "19).\n\nve)\n\n10)\n\n41).\n\n27).\n\nY\n\nS wo. >\n\nG\n\nSupervised leowning +s meclel that tamed with\nlabo! cata ano at sp used to preclset the output\nPor the gruen mpet\n\nWe car Prd out, an oultlrer m phe dala fy\n\nclassify he lata aol sage ha Ailsa\nYeu\n\nposs\nove a an oubdlser,\n\nad",
+  "processing_duration_ms": 3291,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.55,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:48:11.056738Z",
+  "language": "en"
+}

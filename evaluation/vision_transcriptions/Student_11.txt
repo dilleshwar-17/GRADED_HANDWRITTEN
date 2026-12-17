@@ -1,0 +1,35 @@
+=== page_0001.png ===
+Q21: D  
+Q22: A  
+Q23: C  
+Q24: A  
+Q25: A  
+Q26: D  
+Q27: A  
+Q28: J  
+Q29: D  
+Q30: B  
+Q31: C  
+Q32: C  
+Q33: B  
+Q34: C  
+Q35: C
+
+=== page_0002.png ===
+Q34: The first picture It's the good classifiers because the linear boundaries are separate the data into 2 parts and with the well space between and don't face any challenges while separating the data. The second picture It's not really good classifiers because there's a few challenges in it but for the space is good which is it's not really close to each other. The third picture The both linear is too close to each other and in sum we don't recommend to have smaller space between each other like this even it doesn't have any challenges, but it's not the good classifier among the 3.
+
+Q21: Supervised Learning is the type of algorithm which is we need the to train the dataset in order to do the prediction of the labeled.
+
+Q29: In KNN we required the data normalization because in KNN we don't need to train the dataset because it's a lazy learner, so they just predict the data to know and using the k neighbor value.
+
+=== page_0003.png ===
+Q21: k in k-means algorithm is the number of clusters that we want to have while we clustering the data.  
+Q22: The continuous attributes are discretized by it is countable and can divide into subdivision into small pieces.  
+Q27: We can find the outlier in the data by checking that those data are in the same group of it or not.  
+Q26: Distinguish between the terms: structured and semi-structured data. Structured data - easy to analyze - easy to understand the structure. Semi-structured data - combination of structured and unstructured - not in order - hard to analyze.  
+Q29: Smee III gives 99% of accuracy for training data-set and it gives 30% of accuracy for testing dataset which mean that this model III need is supervised learning and it takes more times and cost on training process and testing.
+
+=== page_0004.png ===
+Q31: List out two major applications of data science - Healthcare.  
+Q32: Name few hyperparameters of machine learning algorithm - regression, k-means clustering, classification.  
+Q33: Regression analysis is the technique that we use to predict the output of the variable.

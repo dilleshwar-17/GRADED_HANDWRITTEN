@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_15",
+  "original_image_id": "55813eee8ea9d944",
+  "condition": "original",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "=\n\n1.9 HeB\n2. A eG\n3,8 ‘5.8\npte ii, C,\n5. 2B\nb tee\n‘. Ib.\n6. ® \\y. B\n7A 1g. €\n$.0 i ate 5\n4.9 20. B\n0. &\n\n21. Supervised Vesting 15 a wedel toy prediction base on lao ed clan\nof the ‘put Reda’) and Ye cudput { teagek)\n\nBS. 2 ynaser application H Up thers\n\n= Lage veconizkion\n\n- neural a Pwoccessi» 4,",
+  "processing_duration_ms": 2959,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.47013513513513516,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:43:56.560726Z",
+  "language": "en"
+}

@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_45",
+  "original_image_id": "e3dfee5b42ba3b96",
+  "condition": "original",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "preyed {\n\nSuloje ct z Del SCONCE\n\nS Yaa cue OFF aQ OS Ym V\n\nSFSSSSS&SEEHHHHH SH OO",
+  "processing_duration_ms": 2351,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4375,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:52:37.757568Z",
+  "language": "en"
+}

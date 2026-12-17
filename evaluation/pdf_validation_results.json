@@ -1,0 +1,1914 @@
+{
+  "summary": {
+    "pdfs_total": 50,
+    "pdfs_ok": 50,
+    "pdfs_failed": 0,
+    "pages_total": 200,
+    "page_images_rendered": 200,
+    "elapsed_seconds": 597.19,
+    "method": "pymupdf",
+    "failures": []
+  },
+  "per_pdf": [
+    {
+      "pdf": "Student_1.pdf",
+      "source_hash": "5844fcf7eddefa1ec44e490002be5f5abf457230d6a44abdfc721b5d5506873d",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\5844fcf7eddefa1e\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\5844fcf7eddefa1e\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\5844fcf7eddefa1e\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\5844fcf7eddefa1e\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_10.pdf",
+      "source_hash": "3e984138fa96f81b216d6350c4c8a7157dece81920fde2ca41c1a3a4037eb44e",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\3e984138fa96f81b\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\3e984138fa96f81b\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\3e984138fa96f81b\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\3e984138fa96f81b\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_11.pdf",
+      "source_hash": "5a5da62890c839011164ad4b5e58ca7aa9eb36df9310990dcc0b3a0ee37f4f01",
+      "page_count": 6,
+      "images_rendered": 6,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\5a5da62890c83901\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\5a5da62890c83901\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\5a5da62890c83901\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\5a5da62890c83901\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 5,
+          "image": "evaluation\\rendered_pages\\5a5da62890c83901\\page_0005.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 6,
+          "image": "evaluation\\rendered_pages\\5a5da62890c83901\\page_0006.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_12.pdf",
+      "source_hash": "2e76dc673d06bf50bb94354ccec3cc2fe19c3fe23989b2e4e637da7fe4de32ad",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\2e76dc673d06bf50\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\2e76dc673d06bf50\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\2e76dc673d06bf50\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\2e76dc673d06bf50\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_13.pdf",
+      "source_hash": "ba7a9027cb2258a5d1034947c041f24d04e8e408d7a8488b4ef19928865a6543",
+      "page_count": 6,
+      "images_rendered": 6,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\ba7a9027cb2258a5\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\ba7a9027cb2258a5\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\ba7a9027cb2258a5\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\ba7a9027cb2258a5\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 5,
+          "image": "evaluation\\rendered_pages\\ba7a9027cb2258a5\\page_0005.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 6,
+          "image": "evaluation\\rendered_pages\\ba7a9027cb2258a5\\page_0006.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_14.pdf",
+      "source_hash": "4a41fc30a0ac6aee35cdb28eb42d3c9d60d01807a372f6fe0ed2680727fce4e7",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\4a41fc30a0ac6aee\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\4a41fc30a0ac6aee\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\4a41fc30a0ac6aee\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\4a41fc30a0ac6aee\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_15.pdf",
+      "source_hash": "e901ade9ecd8eb6ab6e13528eb474a5e7bf2bc80edf30c508e676e37c9de996b",
+      "page_count": 6,
+      "images_rendered": 6,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\e901ade9ecd8eb6a\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\e901ade9ecd8eb6a\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\e901ade9ecd8eb6a\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\e901ade9ecd8eb6a\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 5,
+          "image": "evaluation\\rendered_pages\\e901ade9ecd8eb6a\\page_0005.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 6,
+          "image": "evaluation\\rendered_pages\\e901ade9ecd8eb6a\\page_0006.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_16.pdf",
+      "source_hash": "5cbb9199304a77edd62d688701ca2f4aca7d280ab8d2f2625b7f2ca26fc5cb39",
+      "page_count": 2,
+      "images_rendered": 2,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\5cbb9199304a77ed\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\5cbb9199304a77ed\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_17.pdf",
+      "source_hash": "261667c6c62ba05890ab9b24c22cfff646993eccb3808572487eb5ec7703f6ae",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\261667c6c62ba058\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\261667c6c62ba058\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\261667c6c62ba058\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\261667c6c62ba058\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_18.pdf",
+      "source_hash": "68622bdd43848e17b487ab47a531eaaff578b1b29e9f9239fa90c59d0075c034",
+      "page_count": 2,
+      "images_rendered": 2,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\68622bdd43848e17\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\68622bdd43848e17\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_19.pdf",
+      "source_hash": "b49444fb96457a21b3a02c45ca2f8d885e34ff0e15a22debfda93dc2d2b3b854",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\b49444fb96457a21\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\b49444fb96457a21\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\b49444fb96457a21\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\b49444fb96457a21\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_2.pdf",
+      "source_hash": "c6c01b8983acd4f6ddc7965399c42d81bc782e2ed30c51dcbea364a6680eab03",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\c6c01b8983acd4f6\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\c6c01b8983acd4f6\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\c6c01b8983acd4f6\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\c6c01b8983acd4f6\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_20.pdf",
+      "source_hash": "ccde2fdeec4170ce6fb8172b6014cfaafce968355b9ebdd6f63934ef941ada42",
+      "page_count": 2,
+      "images_rendered": 2,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\ccde2fdeec4170ce\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\ccde2fdeec4170ce\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_21.pdf",
+      "source_hash": "0179e730e570f04453b0e63d914f85a2251e9ebcbe4f828c212dc0befa2e14d9",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\0179e730e570f044\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\0179e730e570f044\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\0179e730e570f044\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\0179e730e570f044\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_22.pdf",
+      "source_hash": "3fee6b404cca4f7bcc745bff02c377980c1a2689de19eddb7e364742297364e6",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\3fee6b404cca4f7b\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\3fee6b404cca4f7b\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\3fee6b404cca4f7b\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\3fee6b404cca4f7b\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_23.pdf",
+      "source_hash": "5b16b5734fafaaff3a571f87b3119e9701122c652c30e09b92de4f905e9562ff",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\5b16b5734fafaaff\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\5b16b5734fafaaff\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\5b16b5734fafaaff\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\5b16b5734fafaaff\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_24.pdf",
+      "source_hash": "76d31a3c784797d5772fa1de31146157820ce95d7317a7067e14d76e5076d9ab",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\76d31a3c784797d5\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\76d31a3c784797d5\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\76d31a3c784797d5\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\76d31a3c784797d5\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_25.pdf",
+      "source_hash": "91a8e0ccb4f800a71da5f45488c928e16871f111cf3a646315243f84b560dbb3",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\91a8e0ccb4f800a7\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\91a8e0ccb4f800a7\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\91a8e0ccb4f800a7\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\91a8e0ccb4f800a7\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_26.pdf",
+      "source_hash": "d92dfd9886e1363f99f2ce282ff86fc5796cf9e71c9a830367b52caad686bd96",
+      "page_count": 2,
+      "images_rendered": 2,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\d92dfd9886e1363f\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\d92dfd9886e1363f\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_27.pdf",
+      "source_hash": "26f6187c52dba51655421fb7b16616f9ae2439241756d8836e410c794c012308",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\26f6187c52dba516\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\26f6187c52dba516\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\26f6187c52dba516\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\26f6187c52dba516\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_28.pdf",
+      "source_hash": "3b20a75dd866bb7f482561879f788143a6565a9192e959af7059ed3b84eaeaaf",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\3b20a75dd866bb7f\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\3b20a75dd866bb7f\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\3b20a75dd866bb7f\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\3b20a75dd866bb7f\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_29.pdf",
+      "source_hash": "51b1ebbca6d28e50831ced2d96950aa3105e7dea621a194afb7fa9457ced67b9",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\51b1ebbca6d28e50\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\51b1ebbca6d28e50\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\51b1ebbca6d28e50\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\51b1ebbca6d28e50\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_3.pdf",
+      "source_hash": "4574939df98a51fa3638229ae69b2d4b632604a3d445c8590f513d7dfd2e3738",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\4574939df98a51fa\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\4574939df98a51fa\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\4574939df98a51fa\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\4574939df98a51fa\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_30.pdf",
+      "source_hash": "e3dfee5b42ba3b96d4deb28a4811d6e51465332aca45b2af62e0e19a23f57f77",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\e3dfee5b42ba3b96\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\e3dfee5b42ba3b96\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\e3dfee5b42ba3b96\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\e3dfee5b42ba3b96\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_31.pdf",
+      "source_hash": "b69692b6c04552b0de1b83dc66d624bbfd4f08b3d8b78511a9e1075b83540040",
+      "page_count": 5,
+      "images_rendered": 5,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\b69692b6c04552b0\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\b69692b6c04552b0\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\b69692b6c04552b0\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\b69692b6c04552b0\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 5,
+          "image": "evaluation\\rendered_pages\\b69692b6c04552b0\\page_0005.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_32.pdf",
+      "source_hash": "2b0fe776e380a75eca38c4e247e02d2d094763025633cea3c5201dd5c4e4b166",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\2b0fe776e380a75e\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\2b0fe776e380a75e\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\2b0fe776e380a75e\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\2b0fe776e380a75e\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_33.pdf",
+      "source_hash": "941f0abf70624cb34ae14121920f958b81e7bc2d02adaf6b19be4751239b2581",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\941f0abf70624cb3\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\941f0abf70624cb3\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\941f0abf70624cb3\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\941f0abf70624cb3\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_34.pdf",
+      "source_hash": "621d48ea2b07f402c194baf4a45872377f1b85221cabe026297bdbd9647939eb",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\621d48ea2b07f402\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\621d48ea2b07f402\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\621d48ea2b07f402\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\621d48ea2b07f402\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_35.pdf",
+      "source_hash": "d4b9b9da4c5799601dd83b66d44248cbf7087c1433b6d1a2806590ea319ae6a0",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\d4b9b9da4c579960\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\d4b9b9da4c579960\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\d4b9b9da4c579960\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\d4b9b9da4c579960\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_36.pdf",
+      "source_hash": "0f2450f5ce5d4b2ff0f3803ae06529b5ed23ee9b2f032636ab885222c4e91233",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\0f2450f5ce5d4b2f\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\0f2450f5ce5d4b2f\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\0f2450f5ce5d4b2f\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\0f2450f5ce5d4b2f\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_37.pdf",
+      "source_hash": "d274d02c6b45eadee5d996321d9060bff73626ed51b619486fd396b05e4e919d",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\d274d02c6b45eade\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\d274d02c6b45eade\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\d274d02c6b45eade\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\d274d02c6b45eade\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_38.pdf",
+      "source_hash": "55813eee8ea9d94466c5ee3e99b9328018210274cbee9ed39be389bcb2715c93",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\55813eee8ea9d944\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\55813eee8ea9d944\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\55813eee8ea9d944\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\55813eee8ea9d944\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_39.pdf",
+      "source_hash": "c59941898efb48c434c2e840b3eba0d9c640f17094e6ff9e83551dbaa7e90358",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\c59941898efb48c4\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\c59941898efb48c4\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\c59941898efb48c4\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\c59941898efb48c4\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_4.pdf",
+      "source_hash": "5c673b9847d2427a51ece2cee62d9b939c3007bd34af740c77d9b2aec3629e68",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\5c673b9847d2427a\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\5c673b9847d2427a\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\5c673b9847d2427a\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\5c673b9847d2427a\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_40.pdf",
+      "source_hash": "8de1de5b92bd9e68e5cd54331995fd7a545ee7932e87572efa8a9979bcba62c1",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\8de1de5b92bd9e68\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\8de1de5b92bd9e68\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\8de1de5b92bd9e68\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\8de1de5b92bd9e68\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_41.pdf",
+      "source_hash": "d5177784dd230d428cb7aa459d3166e4f9857c94995288c0ded0c26900f03651",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\d5177784dd230d42\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\d5177784dd230d42\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\d5177784dd230d42\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\d5177784dd230d42\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_42.pdf",
+      "source_hash": "b3a716e9112ddd6c1e29e6ecb265bd9bc07452bf35dc7a0758199b43f7b4b6d3",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\b3a716e9112ddd6c\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\b3a716e9112ddd6c\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\b3a716e9112ddd6c\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\b3a716e9112ddd6c\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_43.pdf",
+      "source_hash": "ee0f38450ffd5e973ecb291c7891e4b7e5fd5285e2760b1f3d87b63bf8a7b151",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\ee0f38450ffd5e97\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\ee0f38450ffd5e97\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\ee0f38450ffd5e97\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\ee0f38450ffd5e97\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_44.pdf",
+      "source_hash": "cd5ec359b2254fe4da07acf0f753a5b8cb9ad4f69f1b649cf73d59032dad6b95",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\cd5ec359b2254fe4\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\cd5ec359b2254fe4\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\cd5ec359b2254fe4\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\cd5ec359b2254fe4\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_45.pdf",
+      "source_hash": "d74efac0a8f2e3ac3abd48b288a1f19d231750cdee585ff492be4acb551b2fd0",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\d74efac0a8f2e3ac\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\d74efac0a8f2e3ac\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\d74efac0a8f2e3ac\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\d74efac0a8f2e3ac\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_46.pdf",
+      "source_hash": "a6fac7648dd8d4e8443ed50a1d396bc070f358106ac5b15d3c8b0784632d1ed6",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\a6fac7648dd8d4e8\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\a6fac7648dd8d4e8\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\a6fac7648dd8d4e8\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\a6fac7648dd8d4e8\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_47.pdf",
+      "source_hash": "98a5440c96bf17acab10b23d5a01607da0119f4c020814e44b7e9c5e15953a3e",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\98a5440c96bf17ac\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\98a5440c96bf17ac\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\98a5440c96bf17ac\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\98a5440c96bf17ac\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_48.pdf",
+      "source_hash": "a64e1e6890fc46e46ace0d3fd4434d6a2a5f04e42c188f0c515fffd61b8845d8",
+      "page_count": 3,
+      "images_rendered": 3,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\a64e1e6890fc46e4\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\a64e1e6890fc46e4\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\a64e1e6890fc46e4\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_49.pdf",
+      "source_hash": "e83bb57e515efe89f530d20f885e5729ffd01258c3153cac38431a8cfd962369",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\e83bb57e515efe89\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\e83bb57e515efe89\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\e83bb57e515efe89\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\e83bb57e515efe89\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_5.pdf",
+      "source_hash": "3bea8ea127a6184f49e6096f0344a6045d428afb4a8449c92ffc9093f9e0205f",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\3bea8ea127a6184f\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\3bea8ea127a6184f\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\3bea8ea127a6184f\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\3bea8ea127a6184f\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_50.pdf",
+      "source_hash": "9eb4d8a2b25accfc7ce6cd4f554ca7e74a08c453e4e6564eef037524b96ab454",
+      "page_count": 6,
+      "images_rendered": 6,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\9eb4d8a2b25accfc\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\9eb4d8a2b25accfc\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\9eb4d8a2b25accfc\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\9eb4d8a2b25accfc\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 5,
+          "image": "evaluation\\rendered_pages\\9eb4d8a2b25accfc\\page_0005.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 6,
+          "image": "evaluation\\rendered_pages\\9eb4d8a2b25accfc\\page_0006.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_6.pdf",
+      "source_hash": "10e9607b612fbcc4003cd0436d1f01eb0c5fd643cdf5ffbdba13eb04cb98dad1",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\10e9607b612fbcc4\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\10e9607b612fbcc4\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\10e9607b612fbcc4\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\10e9607b612fbcc4\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_7.pdf",
+      "source_hash": "ec3831ed8b3cbce573f25548ac26c68bb8d7649ac6d2f0dc8a776049c2276752",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\ec3831ed8b3cbce5\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\ec3831ed8b3cbce5\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\ec3831ed8b3cbce5\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\ec3831ed8b3cbce5\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_8.pdf",
+      "source_hash": "6b3162dbc2d9b5920b9ff87c753ff0a5ccad014dc5f37f1c011c930778a64a99",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\6b3162dbc2d9b592\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\6b3162dbc2d9b592\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\6b3162dbc2d9b592\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\6b3162dbc2d9b592\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    },
+    {
+      "pdf": "Student_9.pdf",
+      "source_hash": "e7416006be0b9be02741efe2aeb05ebf7f14dae50d6e4340b3ac8367569240e1",
+      "page_count": 4,
+      "images_rendered": 4,
+      "method": "pymupdf",
+      "errors": [],
+      "pages": [
+        {
+          "page": 1,
+          "image": "evaluation\\rendered_pages\\e7416006be0b9be0\\page_0001.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 2,
+          "image": "evaluation\\rendered_pages\\e7416006be0b9be0\\page_0002.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 3,
+          "image": "evaluation\\rendered_pages\\e7416006be0b9be0\\page_0003.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        },
+        {
+          "page": 4,
+          "image": "evaluation\\rendered_pages\\e7416006be0b9be0\\page_0004.png",
+          "width": 3720,
+          "height": 5261,
+          "error": null
+        }
+      ]
+    }
+  ]
+}

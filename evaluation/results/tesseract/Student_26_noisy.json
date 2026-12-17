@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_26",
+  "original_image_id": "91a8e0ccb4f800a7",
+  "condition": "noisy",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "aime & ee\n\nAG hong,\n\nLittle ov No autocorrelation\ndevo\nWaar 1 14 Qi Stance\n— YEGY $$jon\nhandom forest\nboo $ ding\na\n\nVeva\nTw Yn\n\nfant S\n\nme © eis # = = es\n\nMea\nGa yea nium bey\n\nc. feature selection\nB. Weems\nC : dime series\np D. Log ists é ve4\n\n@ porva.rn eter 5 of\n\n£5570\"\n\nHe algorit hr Comedel Varia bles)\n\nA. Tree\n\ndrogena\\\nbt Ot eh\n\nG. ipussy pow ts\n\nlee 2 oA",
+  "processing_duration_ms": 3819,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.42976190476190473,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:47:17.432640Z",
+  "language": "en"
+}

@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_21",
+  "original_image_id": "621d48ea2b07f402",
+  "condition": "combined",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "pege { of",
+  "processing_duration_ms": 2322,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.6133333333333334,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:45:51.035105Z",
+  "language": "en"
+}

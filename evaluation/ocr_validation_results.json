@@ -1,0 +1,57 @@
+{
+  "tesseract_version": "5.5.3.20260724",
+  "engine_id": "tesseract",
+  "languages_tested": {
+    "eng": {
+      "status": "success",
+      "transcription": "",
+      "confidence": 0.0,
+      "processing_time_ms": 1159,
+      "error": null,
+      "model_version": "5.5.3.20260724"
+    },
+    "tam": {
+      "status": "error",
+      "transcription": "",
+      "confidence": 0.0,
+      "processing_time_ms": 169,
+      "error": "(1, 'Error opening data file C:\\\\Program Files\\\\Tesseract-OCR\\\\tessdata/tam.traineddata Please make sure the TESSDATA_PREFIX environment variable is set to your \"tessdata\" directory. Failed loading language \\'tam\\' Tesseract couldn\\'t load any languages! Could not initialize tesseract.')",
+      "model_version": "5.5.3.20260724"
+    },
+    "ben": {
+      "status": "error",
+      "transcription": "",
+      "confidence": 0.0,
+      "processing_time_ms": 172,
+      "error": "(1, 'Error opening data file C:\\\\Program Files\\\\Tesseract-OCR\\\\tessdata/ben.traineddata Please make sure the TESSDATA_PREFIX environment variable is set to your \"tessdata\" directory. Failed loading language \\'ben\\' Tesseract couldn\\'t load any languages! Could not initialize tesseract.')",
+      "model_version": "5.5.3.20260724"
+    },
+    "hin": {
+      "status": "error",
+      "transcription": "",
+      "confidence": 0.0,
+      "processing_time_ms": 187,
+      "error": "(1, 'Error opening data file C:\\\\Program Files\\\\Tesseract-OCR\\\\tessdata/hin.traineddata Please make sure the TESSDATA_PREFIX environment variable is set to your \"tessdata\" directory. Failed loading language \\'hin\\' Tesseract couldn\\'t load any languages! Could not initialize tesseract.')",
+      "model_version": "5.5.3.20260724"
+    },
+    "tel": {
+      "status": "error",
+      "transcription": "",
+      "confidence": 0.0,
+      "processing_time_ms": 177,
+      "error": "(1, 'Error opening data file C:\\\\Program Files\\\\Tesseract-OCR\\\\tessdata/tel.traineddata Please make sure the TESSDATA_PREFIX environment variable is set to your \"tessdata\" directory. Failed loading language \\'tel\\' Tesseract couldn\\'t load any languages! Could not initialize tesseract.')",
+      "model_version": "5.5.3.20260724"
+    }
+  },
+  "languages_installed": [
+    "eng"
+  ],
+  "languages_not_installed": [
+    "tam",
+    "ben",
+    "hin",
+    "tel"
+  ],
+  "pdf_rendering": "blocked_pending_poppler",
+  "note": "PDF-to-image rendering requires poppler system library. Tested with generated images only. Only English (eng) language pack is installed."
+}

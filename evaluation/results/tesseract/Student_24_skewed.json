@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_24",
+  "original_image_id": "76d31a3c784797d5",
+  "condition": "skewed",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "av «Ee\n\n: supervised leavaa nrg rs\n\nVabeled\nrow aM\neta\n\nox Rv\n\ndata whith mcoms thal\n\n4 column om alco evepec ted ov\n\ngro cess all data sek with specifre onleprvvithen B Jie\n\n4\n\nWV te fma the pattern that\n\nype of rachme leaven\n\nthat use the\n\nwe haw to proved all data even\n\n1 put then the mathme ai!\n[pear fegress'\n\neon reach the the evpected oa\n\n———",
+  "processing_duration_ms": 3169,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5627631578947369,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:46:37.781501Z",
+  "language": "en"
+}

@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_17",
+  "original_image_id": "5a5da62890c83901",
+  "condition": "original",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "VU\n\nsv)\n\nA Aa\n\no AFA @€ FAV Dm QO DAD GD\n\nz=\n\n=\n\n“\n\nMN +H\n\ngie«n S52 BF Be E\n\nDaas. 1 of &",
+  "processing_duration_ms": 2390,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4857142857142857,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:44:31.003182Z",
+  "language": "en"
+}

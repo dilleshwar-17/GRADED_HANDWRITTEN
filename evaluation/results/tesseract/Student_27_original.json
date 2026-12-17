@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_27",
+  "original_image_id": "941f0abf70624cb3",
+  "condition": "original",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "£S/,\ndt.\n17].\n\nSolution\n\ndD. Nl of the mentioned\n\na., Zevd\n\nfa ; Hamming Distance\n\n-C - Both AB\n' @—Lrneor regression A £ Deersion Free\n\nh-Vete Bo > Baggs\nR-zere B : one\n\n2 Pre anakt @ Seatter clot\n\n. d-Lives 9: point\n\n. fiean\n\n-a veal Number\n- Feature Selection\n\nRegression)\n\n. firme series\n\nB. Logeistie veqress iar\n\nC. pararneler of the mi algorithm Lmdet variable)\n\n\\. Tree\na",
+  "processing_duration_ms": 3379,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.44273972602739725,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:47:24.424377Z",
+  "language": "en"
+}

@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_36",
+  "original_image_id": "c59941898efb48c4",
+  "condition": "combined",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Answers\ni> At. D\na 2. 8\n3. > 128\n4. Fy ee\nS ¢ SS)\nCc. 2 MG. ¢\nx AG Dy\ngH AC\njo Libel oe\n16. @ zo. ¢\n\nat. Supervised learning 18 a type of mache learning Where user\njas \\abeled data input impute wthe depenclencres ih ovdey to\n\nfond the output. There as tectcher that tehy which data batt\n\nbe tpedted and ubich clade iS nof Example thelucles: deciSton Ares\n\n29. A model HI gre 09% f accuracy fy tratoing ddase}\nQnol ft give 30% ot accu Rly) for testing deta se |\nCommen/ on Medle/ Mg .\n\n: ‘Traansog aetasef has Proper Pped values\n\na(S\nMag chdaset yy MIA Taped veal,\nSe\n\npage: 4",
+  "processing_duration_ms": 4077,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4817886178861789,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:50:20.494768Z",
+  "language": "en"
+}

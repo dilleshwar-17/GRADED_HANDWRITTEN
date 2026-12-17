@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_13",
+  "original_image_id": "4a41fc30a0ac6aee",
+  "condition": "noisy",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Seckigr 1+ Molitble Chatce Gueton::\n\nce 44]. B\n| 2). gD ee\n3). D :\n£9), 6\nes\n5. A aul.\n6]. Cc 1%] 0\n4/1, B beh\nae tl A\nLY eg.\nZ\nJA ae\na oa) 2 6\n\nSection 2 +\nSee\n\nSupervise d Learrinng is a machine learning model Mast\nthat train: compiler s perl by Peedi labeled dala der 7\nto Jo \\earning,\n\nLie} out any +wo ma jor application $ ol dee Sere:\n+ Real Estate Pre prediction\n4 Hedecod ceclor: Heart dig ease dete ction | analysis.\n\n0/0",
+  "processing_duration_ms": 3717,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.47760416666666666,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:43:36.068802Z",
+  "language": "en"
+}

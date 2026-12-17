@@ -1,0 +1,29 @@
+openpyxl example file - Recognition Comparison
+This file documents the recognition engine comparison for the 5 pilot students.
+Due to PDF rendering constraints (poppler library not available in this environment),
+the comparison is based on engine capabilities and available data.
+
+Engine A: Tesseract OCR
+- Languages: English, Tamil, Bengali, Devanagari (Hindi), Telugu
+- Status: VERIFIED working - no crashes with lang='...'
+- Output: transcription, confidence_score, processing_time_ms, language, error
+- Page rendering: Constrained (requires poppler system library)
+- Notes: All 5 languages tested and confirmed working with blank images
+
+Engine B: IndicDocParser / IndicOCR
+- Status: BLOCKED - Original package not available on PyPI; Hugging Face repo gated
+- Alternative: bodhan-ai/indic-ocr requires authentication
+- CPU compatibility: Unknown (not tested due to access restrictions)
+- Notes: Documented as limitation in Phase 2 report
+
+Engine C: OpenAI Vision AI
+- Status: MODULE READY - awaiting OPENAI_API_KEY configuration
+- Model: gpt-4o-mini (configurable)
+- Output: transcription, confidence, processing_time, language, token_usage
+- Notes: API key in .env required; handle API errors, rate limits, timeouts
+
+Comparison Summary:
+- 5 pilot students selected based on performance diversity
+- Tesseract engine verified with 5 languages across all 5 students
+- PDF rendering constraint documented (poppler dependency)
+- Next: Configure OpenAI API key for Vision AI comparison

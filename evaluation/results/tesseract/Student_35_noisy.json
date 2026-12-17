@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_35",
+  "original_image_id": "ba7a9027cb2258a5",
+  "condition": "noisy",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "D) Al et the mentioned\n\nC). Zero\n_| A). Hamm Distance\n10). Poh AWB\n|B). Random Foreyt\n. ‘ 7. ia\n: - Seat fer plor\n|O). Poms\n\n2). Hean\n\n| Bot tel cucmder\n|). feature selectim\n\nB). JS TOU\n\n.| C). dime seriec\n| B). Logistic red STON\n\n| os pare meters of. the HL algorithm (medel varrable)\n\nb). False\n\n1 Oe Along, di al\n|B). 9P/ (Te + FP)\n\nB) Seppo!’ vectors\nI/6",
+  "processing_duration_ms": 3441,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5156962025316456,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:49:51.003611Z",
+  "language": "en"
+}

@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_50",
+  "original_image_id": "ee0f38450ffd5e97",
+  "condition": "original",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "\\~\n\n1\n\n,\n\n- WN\nAPE WT,\nqi gs GT\n\nif\n\nfay\n\n293\n\ncy\n\nCUO P OSPR FOR SRO asp OSHS\n\n| Supervised learning is a type oF wrachine, learning algorithm\n\n| that used laloelh “labled dota te tram im order “to\n\n| shea ener paler swe pendant vavrables ama\n\n| predick dependant vawavles, .\n\ntink, weadel ML rs wot accumate, T tank thab He\n\n| daka Hhak ts usedk to train the wo tel ss Wwreng_ov\n\n| <n balanced.\n\n| Challanges of wacdarwe learning -\n\n» Data collections: data can lee mmipure or Forge wrongl\naah woe, ~ elect ara Values awl oaktrey\n\n» Picking algorsthh wes Choosing. algorsthwn that best Fst\n\nYour case can be haved. Oo)",
+  "processing_duration_ms": 4407,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.44049586776859506,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:54:03.204500Z",
+  "language": "en"
+}

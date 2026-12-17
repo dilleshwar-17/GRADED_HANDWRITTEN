@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_46",
+  "original_image_id": "e7416006be0b9be0",
+  "condition": "noisy",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Nrsiey cll ques Aion\nDP A\\\\ of the men jioned\nGo Oe.\n\n3, All of dn men tioned .\n\n. yegrvessias\n\nAh, Dec so Avec\n\nN\\, \\po -\nB-, One\nA, ben chord °\n\nc, Hy pex planes:\nG, Mean .\nB ayeal numbey -\n\nC, Fealure Seleciw\n\nNode. . Oy @",
+  "processing_duration_ms": 3037,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5501785714285714,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:53:04.632441Z",
+  "language": "en"
+}

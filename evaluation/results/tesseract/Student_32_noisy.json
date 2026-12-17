@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_32",
+  "original_image_id": "b3a716e9112ddd6c",
+  "condition": "noisy",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "2G\n3.A\n\nuA\n>.\nGe\n\nae dal\nie\n3A\n10. B\nMeee\nWEG\n38\n\nMMe\n\nNS 0)\n\nNGS\n\n13.0\nWares\n\n19.8\n201.",
+  "processing_duration_ms": 2464,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.39166666666666666,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:48:53.270558Z",
+  "language": "en"
+}

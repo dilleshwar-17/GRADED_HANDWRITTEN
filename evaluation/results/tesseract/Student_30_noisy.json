@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_30",
+  "original_image_id": "a64e1e6890fc46e4",
+  "condition": "noisy",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "(2).\n\n(3).\n\n19).\n\nIg):\n\n10)\n\n91).\n\n7).\n\nyy\n\nSeo\n\né\n\nSupervised lecuning 35 mecle!l that  tramecl wth\nlabo! cata ano at cp used to preclset the output\nPor the gruen m put .\n\nWe cat Pmd out, an oultirer Mm phe dela fey\n\ncloss i Fy Vg loko a yl oo ae ae\nYeu\n\npor?\none a an oubdlser.\n\na4",
+  "processing_duration_ms": 3304,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5222222222222223,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:48:23.819163Z",
+  "language": "en"
+}

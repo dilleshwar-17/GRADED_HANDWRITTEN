@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_22",
+  "original_image_id": "68622bdd43848e17",
+  "condition": "original",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "-\n\n14.8\n{2.0\n13.8\n14.-C\n457A\n16.G\n472\n4%,\n4g,\n\n20.C\n\n@vV9 pod\n©\n\nOD CAH OMLS ww\nin PS DB\n\nfe)\n\nSupervise learomg is the meclern Imgage of al gorthn\n\nmodel that ralreads) naw caput & mpat bat, giving £o input to\nmachine and and proticl the output and keep goiny unt!) get\n‘eo level od The exxprE:\n\n(a9 Begression oralysis 3s the process oF wachine learn thos\nare ‘ying 4o ~understandy learn ng , oma lying Ue reloabess,\n«sho of Aaba\n\nWecan use outlier delection.\n\n@3). ota normaczation is requiret kw bocasus 39 4\nprocecs ot preparors in odhich hele ormonize the Atfeatt>\nto unders to doba into orm scale L",
+  "processing_duration_ms": 4398,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4666666666666666,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:45:55.436472Z",
+  "language": "en"
+}

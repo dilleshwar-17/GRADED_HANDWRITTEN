@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_34",
+  "original_image_id": "b69692b6c04552b0",
+  "condition": "blurred",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "los)\n°\nba 4\n\niC OA Ht FMS W &\n: :\n\n[S}\nv\ni)\n\nGo } @S\n2 Sa OC as oS a\n\nOo 2 OO 2 Ow\n\nFase (1) of 5.",
+  "processing_duration_ms": 2728,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.36142857142857143,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:49:27.924765Z",
+  "language": "en"
+}

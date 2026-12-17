@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_19",
+  "original_image_id": "5c673b9847d2427a",
+  "condition": "skewed",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Answer cll Queation\n\n4,8\n42.\n\n\\a-\n\niu.\nis.\nic.\n\\7.\n1B\n1%.\n20,\n\n4, perce =>r yo Ff\n7 PO POR! P Oo\n\no\n\nAnswer al Qoestion\nQI. Supervised Learn is Yhe Mache Lacarning algorithn\nm Whide datas 1 abe Cor Hne model co Ural rt howe\non the bexach be predict .\n2g. Modey Mh Seer do be over titted Yhals Hhe reason\nYaak 15 vou) iN predict the data on the bain set\nhpwener st so poorly prearet what Hie y Haven? ‘Kean\nrohich cS not good for real Hime prdrctron,\nQD. Rearersion analysrs rs phe process of choo Gina\nand Ped on Lhe Coatuve ih the dataset so Ural rt\n\ncan therease phe accoragy of Me ML model, Js",
+  "processing_duration_ms": 3826,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5617322834645669,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:45:10.003840Z",
+  "language": "en"
+}

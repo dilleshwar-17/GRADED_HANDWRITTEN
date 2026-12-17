@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_45",
+  "original_image_id": "e3dfee5b42ba3b96",
+  "condition": "combined",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "pye !\n\nHoye. Deln erence\n\n<\nSe a OS a\n\nSPSS &SO6OHHHDHS OOD",
+  "processing_duration_ms": 2778,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.32666666666666666,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:52:51.132696Z",
+  "language": "en"
+}

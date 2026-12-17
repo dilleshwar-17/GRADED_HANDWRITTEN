@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_44",
+  "original_image_id": "d92dfd9886e1363f",
+  "condition": "dark",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "acr\n\nlof\n5 BH\nGB\n\n6.8\na- 8\n\nae\n\n9.¢\n\n‘0. @\nWB\nad,\nB.D\nKC\n| 5. 8\nHW. ¢\n| Fe\n“8 ¢\nMB\nlz. re\n\n2D. Walliev detector 5 We Process oP Gepaversny odd esto, tn c¥dey to\n\nwunevonr Bo aceuvacw of wall and doeverces Ha simotmerans Ceallo 0 bak. 0)",
+  "processing_duration_ms": 2406,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.44799999999999995,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:52:22.834808Z",
+  "language": "en"
+}

@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_13",
+  "original_image_id": "4a41fc30a0ac6aee",
+  "condition": "original",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Section 2+ Muthtple Choice Guathons:\n\na1 ul]. 8\n2). gD sob\n3), ,\nthie 13), B\nSTA jul. C\n6]. © is) D\nI, B to]. ¢\ng/. C 1H OA\n\ni FES\nSlop ‘ate\n— ey ae,\nsection 2 *\n\nne learning model thar\nlabeled dela Jor 71\n\nSupervise d Learrinng is a macht\ntod train: computer s weil by peediNG\nto Jo \\earning,\n\nList out any two ma jor applicotion $ ot doe serene :\n+ Real Estate Pre prediction\nA Medrcak sector: Heart dig eas dete ction | analysis.\n\n0/",
+  "processing_duration_ms": 3199,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5436842105263158,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:43:21.995554Z",
+  "language": "en"
+}

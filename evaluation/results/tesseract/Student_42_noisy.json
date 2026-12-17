@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_42",
+  "original_image_id": "d5177784dd230d42",
+  "condition": "noisy",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Each quetion carries f marks\n\na Oe se =\n\nwal\n\n== ad\nMeee ee ee ee ee",
+  "processing_duration_ms": 2957,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4994736842105263,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:51:58.357891Z",
+  "language": "en"
+}

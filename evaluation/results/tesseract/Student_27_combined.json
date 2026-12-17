@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_27",
+  "original_image_id": "941f0abf70624cb3",
+  "condition": "combined",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "L&I.\n£5.\n4h.\n47].\n\nB.\n\nB.\n\noe\n8 Regyessien!\nree\n\nB.\n\nee\n\nA.\n\nSolution\n\n— 9. Ml of the mentioned\n\no. Zev\n\nPp . Hacvrnng Distance\n\n- C - Both AFB\n: @—tyrear—4egzession ft . Deersion Fre?\n\nh--Vete B + Baggs\nhezere B : one\n\nee atall 2” Seatte’ clot\n\nhe bee oO: pot\n\n(lean\na veal Number\n\nFeature Se bection\n\nfame series\n\nLogesstie vegyession\ngararneley od the mi algovithm cmedel variable)\n\nS\nlyue",
+  "processing_duration_ms": 3895,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4251948051948052,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:47:41.706218Z",
+  "language": "en"
+}

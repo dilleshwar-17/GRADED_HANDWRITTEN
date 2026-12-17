@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_33",
+  "original_image_id": "b49444fb96457a21",
+  "condition": "noisy",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Answer\n\nSES\n\nQOOSS @OHOSOOHGOQOHOG © O\nPou ~_Qeore OY Do 2 22\n\n-\n29. Why data. vormelszarion is required wn K-NN §\n+» Becouge wn K-WW Dala con\n\nne ocralze toy siseft Like k- mean.\n\nX i a\noh. ELucidate any touso challenges of Nockinee Lenenns,\n\nSle challenges ot Vachinee Leownang\n\nHam py eae\n39. Ott challenge ot MNachrnee Leos onng. 3S AnfRcault to ondorsand\n\na\\\\ the agers. oon Some agentes of fhe agerithven. ante Ayo\n\nSemiler.\n\n55 Werk ko used python code and.",
+  "processing_duration_ms": 3696,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.49579545454545454,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:49:14.491405Z",
+  "language": "en"
+}

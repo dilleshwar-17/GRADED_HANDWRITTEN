@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_30",
+  "original_image_id": "a64e1e6890fc46e4",
+  "condition": "skewed",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "a\n\nuo\n\nDAC\n\n9) ae)\n\ny). 1A\n\nr) \\C\n\nWW).\n\niv).| C\n\nD\n\n13) 2\n\nVili\n\nI§).\\ C\n\n16). {eC\n\nt7).| 4\n\n0)\n\n1). Supervised leowniig = 8 mode! that tramecl wiih\nlabe! data anol it 'f used fo genet? he autpat\nfor the giver mpet .\n\na7).| We cat Fmd oth an outlrer m he dada by\ntoss sy wre later wl\neto eo als pornd out pe ol foren +\none a on oudlier,\n\nnA\n————————",
+  "processing_duration_ms": 3495,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4822619047619047,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:48:17.604712Z",
+  "language": "en"
+}

@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_31",
+  "original_image_id": "a6fac7648dd8d4e8",
+  "condition": "original",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "t=\n\naw 4+ DD NH ££ &\n\ni\n\n2S\n\npf\n\nOn PCP FOO FPSO\npa >\n\nPO DOD 0 &\n\nAnswer\nFinsioer |\n\n19. B\n\nO0°C",
+  "processing_duration_ms": 2421,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.557741935483871,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:48:29.519396Z",
+  "language": "en"
+}

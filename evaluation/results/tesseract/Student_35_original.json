@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_35",
+  "original_image_id": "ba7a9027cb2258a5",
+  "condition": "original",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "D) Al et the mentioned\n\nCc). Zero\n| A). Hamm Distance\n10). Ph AWB\n|B). Random Foreyt\n. Z Sy\n: ‘ Seat}er plot\n|O). Poms\n\n2). Hean\n\n| B.-@ \\ real, number\n| As feature selectim\n\nPp). JS FOU,\n\n.| C). Hime  seriee\n| B). Legistic WAS FON\n\n| ees pare meters of. the HL algorithm (medel varrable)\n\nb). False\n\n| Oe Along di al\n|B). 9P/ (Te FP)\n\n5) Seppo!’ vectors\n1/6",
+  "processing_duration_ms": 3380,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5119230769230769,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:49:37.140862Z",
+  "language": "en"
+}

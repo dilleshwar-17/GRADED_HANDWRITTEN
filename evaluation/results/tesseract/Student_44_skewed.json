@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_44",
+  "original_image_id": "d92dfd9886e1363f",
+  "condition": "skewed",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "\\o.\nWd\n4u Cc\n\ni. =\n8\n\\G. C\nRF\nwh. C\n4B\nXD. Wie’ jetedror » Se proces oh cept)\n\n0 ; eA\nWe arctNAGN OF pros \\ and dae verse\n\n\\\n\naa van\n\nodd edoto,\n\ncn AA\n\ncralo ©",
+  "processing_duration_ms": 2453,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4404166666666666,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:52:25.292206Z",
+  "language": "en"
+}

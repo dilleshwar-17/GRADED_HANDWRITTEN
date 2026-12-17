@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_8",
+  "original_image_id": "3b20a75dd866bb7f",
+  "condition": "dark",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "aad.\n\nke. (e",
+  "processing_duration_ms": 1847,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.6944444444444444,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:41:58.133109Z",
+  "language": "en"
+}

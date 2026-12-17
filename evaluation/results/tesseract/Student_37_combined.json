@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_37",
+  "original_image_id": "c6c01b8983acd4f6",
+  "condition": "combined",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Poets)\n\nach\n\nLe\n\n2 fh\nG. A\n8\nA&C\na. A\nae\n\nLa\n10.6\nBs\n1 €\n\nith\n\nIe. ho\nIs. fy\n\nee\naes\nae\n\n4. 8\nLo. Ce",
+  "processing_duration_ms": 2900,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4270967741935484,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:50:34.755770Z",
+  "language": "en"
+}

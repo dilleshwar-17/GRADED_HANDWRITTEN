@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_33",
+  "original_image_id": "b49444fb96457a21",
+  "condition": "dark",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Dasuier\n\nao gv\n\nQOOSS @OHOSOOHGOQHOG © O\nPa. ePpAMOnrFPDPVDYD™F »D>\n\n-\n29. Wy data. normalization ys requived wm K- NN Y\n+» Becouge wn K-WW Dala con\n\nnel ocralze toy shseft lake k= mean.\n\n: a)\ngh. ELucidate any tuo challenges of Yiadunee Lesser?\n\nlg challenges ot Vachinee Leorrang\n\nHam py eae\n39. Gt Challenge ot MNachrnee Leos ong. 3S AnfRcault to ondorsand\n\nall the agorita. on Some agentes of fhe agarsithvon, ane yoo\n\nSemiler.\n\n55 Work ko used python code and.",
+  "processing_duration_ms": 3159,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4919767441860465,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:49:04.041888Z",
+  "language": "en"
+}

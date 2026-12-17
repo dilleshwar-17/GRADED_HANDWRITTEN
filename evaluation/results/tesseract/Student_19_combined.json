@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_19",
+  "original_image_id": "5c673b9847d2427a",
+  "condition": "combined",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Answer oll Quetion\n\nr5 1,8\n2h jac\nBA Ia. &\nuh Wc\nSs 8 is -B\nGc Cec\n€4 aS\nea 1d. &\n\nRO. 8\n\no\nie\n\nAnswer al Question\nQI. Soperuised Learning 15 Yhe mache Lacarning agorithra\nTr Whide datases 15 lad for He model co Hal rt hoe\nhor the baxqch be gredick .\nag. Modd MA Seem to be overtitted Yhals he reason\nYaok t> t© voell 1 predict Hae data on the drain set\n\nWowener st'$ so vorly prea ret What rey haven't train\nwhich cs not good for real mt predictron,\n\nQD. Reararsion analysts ts the Process of Choo Sina\nand Ted ocing he Feature rm the dataset so Ura} rt\nCan Thcrease the accurasy of re ML model. (1).",
+  "processing_duration_ms": 4057,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.574047619047619,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:45:22.094899Z",
+  "language": "en"
+}

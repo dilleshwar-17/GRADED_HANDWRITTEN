@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_45",
+  "original_image_id": "e3dfee5b42ba3b96",
+  "condition": "noisy",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "pye !\n\nSCOnc!’\n\n(4))\nYe\n\nhoje ct .\n\nBAS\n\ni CR feo ee ee Se\n\nSF O2©SS6SESHO5H5HS OS",
+  "processing_duration_ms": 3160,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.27714285714285714,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:52:48.350628Z",
+  "language": "en"
+}

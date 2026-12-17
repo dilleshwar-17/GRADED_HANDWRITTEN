@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_20",
+  "original_image_id": "5cbb9199304a77ed",
+  "condition": "blurred",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Wel NEE ASE eSeuey BSeaeb Y\nGOA KR |OD © HO GOHO®D © @OH®HGD © @®",
+  "processing_duration_ms": 2412,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.33529411764705885,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:45:32.253408Z",
+  "language": "en"
+}

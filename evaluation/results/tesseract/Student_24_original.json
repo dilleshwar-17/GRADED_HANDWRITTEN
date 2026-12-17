@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_24",
+  "original_image_id": "76d31a3c784797d5",
+  "condition": "original",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "nA fe oe\n\n20.\n\nSPerrwe a PM ow\nwD\n\n; Supervised learae ning ns a Hype of machme leavrg that use fhe\nlabeled dady\n\nrow omd column amd alyo erepec ted ov! ud Neon te\nclave process all data sel with spectfre\n\nwhith mmcoms thak we haw provrle all dala even\n\nmathme ax!\nalyrorithyn ¥ like [mear Aegress rm\nnN Rwy to Ima the patter, thad em reach the Ve Cupected Sahay",
+  "processing_duration_ms": 3142,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5192,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:46:31.695880Z",
+  "language": "en"
+}

@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_30",
+  "original_image_id": "a64e1e6890fc46e4",
+  "condition": "dark",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "(2).\n\n(3).\n\n15).\n\n16).\n\n10)\n\n91).\n\n27).\n\nY\n\nCS co «o> =\n\n€\n\nSupervised leoning +s meclel that tamed with\nlave! clata ancl at vs usec to precdstt Lhe outpat\nfor he giumr mput.\n\nWe cat Fmd ot, an oultirer m phe dela fey\n\nclassify the lata anol cage ak aida\nYeu\n\nposs\none a an oubdlser,\n\nad",
+  "processing_duration_ms": 3044,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5162295081967213,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:48:14.105185Z",
+  "language": "en"
+}

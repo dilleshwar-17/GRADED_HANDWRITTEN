@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_16",
+  "original_image_id": "5844fcf7eddefa1e",
+  "condition": "blurred",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "1 Dd\n2.¢\n\n3.8\nLin\n5s. 8\n6.8\n7. 8\n9.9\n9.9\n\nlo. 9\n. @\n(2.6\n13.8\nuoc\n(s.B\nle. c\n7. 8\nWoc\nI9.8\n2 6\n\n21, Supervised leomning is a machine Leorning algo rith\nwhich we give labeled data as input and expect\n\noutput as prediclfon we aon\n\n\\] tokal 3",
+  "processing_duration_ms": 2564,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.6194827586206897,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:44:22.576381Z",
+  "language": "en"
+}

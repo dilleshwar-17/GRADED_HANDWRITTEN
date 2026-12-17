@@ -1,0 +1,29 @@
+openpyxl example file - Ground Truth Comparison
+This file compares automated recognition outputs against teacher ground truth.
+
+Ground Truth Sources:
+- Teacher_manual_marks_Anonymized.csv: Itemized teacher marks for 50 students
+- answerkey.txt: Correct answers for 35 questions (20 MCQ + 15 Short Answer)
+- Question.txt: Full exam text with instructions
+
+Pilot Student Comparison (5 students):
+- Student_1 through Student_5
+- MCQ correctness: student answer vs. official answer key
+- Short answer marks: vs. teacher-assigned marks (0.0-2.0 per question)
+- Total score: vs. teacher total (max 50)
+
+Data Quality Notes:
+- Special values in teacher CSV: NC (No mark), - (not corrected), TRUE (correct answer)
+- Student IDs mapped: Student_1 ↔ Student_1.pdf, etc.
+- MCQ responses from Student_MCQ.csv columns Q1-Q20
+- Short answer marks from Teacher CSV Q21-Q35 columns
+
+Metrics to populate:
+- Exact MCQ correctness count
+- Exact total-score agreement
+- Mean absolute error (MAE) between automated and teacher marks
+- MAPE where meaningful
+- Over-marking count (automated > teacher)
+- Under-marking count (automated < teacher)
+- Wrong-answer false acceptance rate
+- Correct-answer false rejection rate

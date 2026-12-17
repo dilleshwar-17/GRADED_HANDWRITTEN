@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_6",
+  "original_image_id": "2b0fe776e380a75e",
+  "condition": "skewed",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "IT. McQ\n\n|\n\nVanda 6. 4A. D 46.-c\nFone 18 2.8 eB\n| A>. ® 18. DB\n)>. D Lee\n\nI. rN 4.9 nu. c 14. A\nee 40.8 45.8 20. °C\nG.\n\nTL. Answee the Questions -\n\n24. Supervised learaing is a ty pe of machine lear ming\nalgorithyn that takes one or mare Input variables\nto pradich tha outcome. Th ts trained om labeled data.\n| The common supervised learning metheds are Wearert Neigh\nNeighbor , Naive Bayer, Decis fon “Wee, Linear regression...\nRK. Data - preprocessing is the first and Most Tmporteond\nstep mM Machine \\earning . The quality of the erckcome\nTS good depends ow dhe date pre processing Dee\nData - proprocessing Is amethod which the data scientist\nase to check oe relationsh\nTemoving my diay trimunin\n\nThen, Samal\n\nP and structure of the date,\n9 null values, changing data Tyee,\n\n@ and yeduce deta dimension , transform dur.\n\nCrom low to high \\evel , addin\nand Finally split data inte\n\n4 and enbancing the data\n2 Lor training and testing ,",
+  "processing_duration_ms": 5020,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.620391061452514,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:41:25.340315Z",
+  "language": "en"
+}

@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_19",
+  "original_image_id": "5c673b9847d2427a",
+  "condition": "original",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Answer cll Queation\n\n4,8\n4Q.\n|3-\nIq.\nis.\nIG.\n\\?.\n1g.\n19.\n20.\n\nwe PH rN fF wb Hw\n5 perce > rp PP\nero rere PF 0\n\n=\n\nAnswer wl Qoestion\nQI. Goperussed Learnma 15 Yhe Machine Laearning, aaorithn\nTr whidn datasch 1 labd\\ for Yhe model co Hal rt have\nhor the bawgch be predic .\n29. Moded Mh Seem 0 be over trtted Yhals the reason\nYok is co wall IN predict the data on he batn sot\nWpwever st’ so poorly prea ret what Mey boven? train\nwhieh cS not aod Coy veal Hrme pred re ron,\n| 2D. Rearasion analysrs rs the process of clreo Sina\nand Ped ocrng, Pre Feature rt the dataset so Mra} rt\ncan iMerease pe accuracy of Ye ML Model, i]s",
+  "processing_duration_ms": 3732,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5416296296296297,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:45:02.347517Z",
+  "language": "en"
+}

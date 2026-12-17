@@ -1,0 +1,26 @@
+=== page_0001.png ===
+Q21: Supervised learning is a machine learning algorithm which we give labeled data as input and expect output as prediction we want.
+
+=== page_0002.png ===
+Q26: Distinguish between structured and semi-structured data. - structured data are the well organized data such as csv file, excel file. - semi-structured data are the data which are half organized such as JSON, html file.
+
+Q27: We find out an Outlier in the data by using Outlier detection technique such as z-score and IQR.
+
+Q28: Data pre-processing is the process for removing incomplete, incorrect and inaccurate data and replacing missing values.
+
+Q25: List out any 2 major applications of data science: • Financial sector • Transportation sector.
+
+Q34: Comment on the performance of the classifiers. • P1: Good classification. The distance between gutters is large and no data between gutters. • P2: Bad classification. There are data between gutters. • P3: Bad classification. The distance between gutters is small.
+
+Q30: Continuous attributes are discretized by converting to interval form. Example: 1, 5, 9, 10, 11, 12, 19, 20 → 1-10, 11-20.
+
+=== page_0003.png ===
+Q22: This model doesn't have high accuracy, so it needs better training dataset or more than one training dataset.  
+Q24: Hard to find dataset to work on. Dataset are expensive and confidential. Required large data to train in order to get accuracy.  
+Q29: Data normalization is required in K.NN because after data is normalized it is easy to give K point, so it will not over fitting or underfitting.  
+Q23: Regression analysis is the method used to analysis the output of regression.  
+Q32: Name few hyperparameters of machine learning algorithm.  
+Q35: Radial Basis function kernel works by using margin vector to calculate distance margin point and hyperplane.
+
+=== page_0004.png ===
+I'm unable to transcribe the text from the image. If you have any other questions or need assistance with something else, feel free to ask!

@@ -1,0 +1,27 @@
+# Core dependencies for the handwritten evaluation system
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.7.0
+pytesseract==0.3.10
+Pillow==10.0.0
+python-multipart==0.0.6
+python-dotenv==1.0.0
+
+# Database
+sqlalchemy==2.0.25
+
+# OpenAI Vision AI
+openai==1.30.0
+
+# Streamlit UI
+streamlit==1.36.0
+
+# PDF rendering
+PyMuPDF==1.23.10
+
+# Image processing
+opencv-python-headless==4.10.0.84
+numpy==2.1.0
+
+# Data export
+openpyxl==3.1.5

@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_38",
+  "original_image_id": "ccde2fdeec4170ce",
+  "condition": "noisy",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "GIss) Nene Se\nawe oc ON OF\n\neo BG ss &\n\ns\n\n44.\n\na ;\nOo Gc <=\n\n47. Tre\n1g. A\n19.8\nVAC\n24. Supervised learning is the prowess or a Way of a machine learning alge rithm to learn trom\nlabeled input. or labeled data.\n\nUF To find ou} Ve outlior in data we can used Ye following: Visualaahen method  Statishcal\nmethod and machine learhing method.\n\n34, k in k-means algoathm is the umber of parhihons Vhat you input. Ex: k=} meaning\n3 partrhons-\n\nIG. Predicting clients risk of death in insurance company, studying crowd contral .",
+  "processing_duration_ms": 3670,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.6133333333333334,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:50:51.822058Z",
+  "language": "en"
+}

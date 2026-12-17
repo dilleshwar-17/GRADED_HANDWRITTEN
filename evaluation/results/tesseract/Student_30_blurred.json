@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_30",
+  "original_image_id": "a64e1e6890fc46e4",
+  "condition": "blurred",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "27).\n\nA\nG\n\nSupervised leowning 7 mocle! Hat tramed wth\n\nlabo! data ancl it ss used fo predtt the outpat\nfor the giuer m pet .\n\nWe cat Fmd out, an outtlrer m= the olada\nyo\n\nclossify wre dete anol  posnd\n\nout pe\ni MF foren ¢\nove a an outlier,\n\na4",
+  "processing_duration_ms": 2904,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5466037735849056,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:48:20.510928Z",
+  "language": "en"
+}

@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_35",
+  "original_image_id": "ba7a9027cb2258a5",
+  "condition": "combined",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "SA S@Y OG ReP -\n\nD) Al 6t the mentioned\n\nC). Zero\n\nA) Hamming Distance\n€). Ph AND\n\nB). Random Foreyt\nA) 2er\n\nC). Scatter plot\n\n©). Points\n\n2). Hean\n\n1. @ real ca ber\n10). feature selection\n\n2). JS TO\"\n\nc). dime serie\n\n| B). Logistic Wed S TOM -\n\ntt! 2). False\n\n10. Blong diagomal\n|B). FP / (se + FP)\n\n\\/é",
+  "processing_duration_ms": 3397,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5139393939393939,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:49:54.403890Z",
+  "language": "en"
+}

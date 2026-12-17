@@ -1,0 +1,532 @@
+{
+  "students": 50,
+  "entries": 1750,
+  "mcq_entries": 1000,
+  "short_entries": 750,
+  "csv_letter_mismatches": [
+    {
+      "student_id": "Student_18",
+      "question_id": "Q18",
+      "teacher_csv": "-",
+      "mcq_csv": ""
+    },
+    {
+      "student_id": "Student_18",
+      "question_id": "Q19",
+      "teacher_csv": "-",
+      "mcq_csv": ""
+    },
+    {
+      "student_id": "Student_19",
+      "question_id": "Q19",
+      "teacher_csv": "-",
+      "mcq_csv": ""
+    },
+    {
+      "student_id": "Student_19",
+      "question_id": "Q20",
+      "teacher_csv": "-",
+      "mcq_csv": ""
+    },
+    {
+      "student_id": "Student_34",
+      "question_id": "Q19",
+      "teacher_csv": "2",
+      "mcq_csv": ""
+    }
+  ],
+  "teacher_vs_key_mcq_total_discrepancies": [
+    {
+      "student_id": "Student_1",
+      "teacher_mcq_total": 12.0,
+      "key_derived_mcq_total": 11.0
+    },
+    {
+      "student_id": "Student_2",
+      "teacher_mcq_total": 10.0,
+      "key_derived_mcq_total": 12.0
+    },
+    {
+      "student_id": "Student_3",
+      "teacher_mcq_total": 11.0,
+      "key_derived_mcq_total": 10.0
+    },
+    {
+      "student_id": "Student_4",
+      "teacher_mcq_total": 15.0,
+      "key_derived_mcq_total": 16.0
+    },
+    {
+      "student_id": "Student_6",
+      "teacher_mcq_total": 15.0,
+      "key_derived_mcq_total": 14.0
+    },
+    {
+      "student_id": "Student_7",
+      "teacher_mcq_total": 9.0,
+      "key_derived_mcq_total": 8.0
+    },
+    {
+      "student_id": "Student_8",
+      "teacher_mcq_total": 11.0,
+      "key_derived_mcq_total": 12.0
+    },
+    {
+      "student_id": "Student_9",
+      "teacher_mcq_total": 9.0,
+      "key_derived_mcq_total": 8.0
+    },
+    {
+      "student_id": "Student_10",
+      "teacher_mcq_total": 2.0,
+      "key_derived_mcq_total": 8.0
+    },
+    {
+      "student_id": "Student_12",
+      "teacher_mcq_total": 12.0,
+      "key_derived_mcq_total": 13.0
+    },
+    {
+      "student_id": "Student_13",
+      "teacher_mcq_total": 19.0,
+      "key_derived_mcq_total": 18.0
+    },
+    {
+      "student_id": "Student_15",
+      "teacher_mcq_total": 5.0,
+      "key_derived_mcq_total": 3.0
+    },
+    {
+      "student_id": "Student_17",
+      "teacher_mcq_total": 14.0,
+      "key_derived_mcq_total": 13.0
+    },
+    {
+      "student_id": "Student_18",
+      "teacher_mcq_total": 10.0,
+      "key_derived_mcq_total": 9.0
+    },
+    {
+      "student_id": "Student_19",
+      "teacher_mcq_total": 11.0,
+      "key_derived_mcq_total": 10.0
+    },
+    {
+      "student_id": "Student_20",
+      "teacher_mcq_total": 9.0,
+      "key_derived_mcq_total": 8.0
+    },
+    {
+      "student_id": "Student_21",
+      "teacher_mcq_total": 13.0,
+      "key_derived_mcq_total": 12.0
+    },
+    {
+      "student_id": "Student_22",
+      "teacher_mcq_total": 11.0,
+      "key_derived_mcq_total": 10.0
+    },
+    {
+      "student_id": "Student_25",
+      "teacher_mcq_total": 13.0,
+      "key_derived_mcq_total": 12.0
+    },
+    {
+      "student_id": "Student_28",
+      "teacher_mcq_total": 14.0,
+      "key_derived_mcq_total": 15.0
+    },
+    {
+      "student_id": "Student_29",
+      "teacher_mcq_total": 16.0,
+      "key_derived_mcq_total": 14.0
+    },
+    {
+      "student_id": "Student_30",
+      "teacher_mcq_total": 13.0,
+      "key_derived_mcq_total": 12.0
+    },
+    {
+      "student_id": "Student_31",
+      "teacher_mcq_total": 14.0,
+      "key_derived_mcq_total": 13.0
+    },
+    {
+      "student_id": "Student_33",
+      "teacher_mcq_total": 12.0,
+      "key_derived_mcq_total": 11.0
+    },
+    {
+      "student_id": "Student_34",
+      "teacher_mcq_total": 13.0,
+      "key_derived_mcq_total": 10.0
+    },
+    {
+      "student_id": "Student_35",
+      "teacher_mcq_total": 11.0,
+      "key_derived_mcq_total": 10.0
+    },
+    {
+      "student_id": "Student_36",
+      "teacher_mcq_total": 11.0,
+      "key_derived_mcq_total": 12.0
+    },
+    {
+      "student_id": "Student_38",
+      "teacher_mcq_total": 16.0,
+      "key_derived_mcq_total": 14.0
+    },
+    {
+      "student_id": "Student_39",
+      "teacher_mcq_total": 6.0,
+      "key_derived_mcq_total": 5.0
+    },
+    {
+      "student_id": "Student_42",
+      "teacher_mcq_total": 14.0,
+      "key_derived_mcq_total": 13.0
+    },
+    {
+      "student_id": "Student_44",
+      "teacher_mcq_total": 11.0,
+      "key_derived_mcq_total": 10.0
+    },
+    {
+      "student_id": "Student_45",
+      "teacher_mcq_total": 10.0,
+      "key_derived_mcq_total": 9.0
+    },
+    {
+      "student_id": "Student_46",
+      "teacher_mcq_total": 17.0,
+      "key_derived_mcq_total": 14.0
+    },
+    {
+      "student_id": "Student_47",
+      "teacher_mcq_total": 13.0,
+      "key_derived_mcq_total": 12.0
+    },
+    {
+      "student_id": "Student_48",
+      "teacher_mcq_total": 6.0,
+      "key_derived_mcq_total": 10.0
+    },
+    {
+      "student_id": "Student_49",
+      "teacher_mcq_total": 12.0,
+      "key_derived_mcq_total": 11.0
+    },
+    {
+      "student_id": "Student_50",
+      "teacher_mcq_total": 13.0,
+      "key_derived_mcq_total": 12.0
+    }
+  ],
+  "n_teacher_vs_key_discrepancies": 37,
+  "blank_short_answer_marks": 185,
+  "problems": [
+    "5 letter mismatches between the two CSVs"
+  ],
+  "teacher_totals": {
+    "Student_1": {
+      "mcq": 12.0,
+      "short": 21.0,
+      "total": 33.0,
+      "key_derived_mcq": 11.0
+    },
+    "Student_2": {
+      "mcq": 10.0,
+      "short": 13.0,
+      "total": 23.0,
+      "key_derived_mcq": 12.0
+    },
+    "Student_3": {
+      "mcq": 11.0,
+      "short": 13.0,
+      "total": 24.0,
+      "key_derived_mcq": 10.0
+    },
+    "Student_4": {
+      "mcq": 15.0,
+      "short": 21.0,
+      "total": 36.0,
+      "key_derived_mcq": 16.0
+    },
+    "Student_5": {
+      "mcq": 11.0,
+      "short": 15.0,
+      "total": 26.0,
+      "key_derived_mcq": 11.0
+    },
+    "Student_6": {
+      "mcq": 15.0,
+      "short": 14.0,
+      "total": 29.0,
+      "key_derived_mcq": 14.0
+    },
+    "Student_7": {
+      "mcq": 9.0,
+      "short": 15.0,
+      "total": 24.0,
+      "key_derived_mcq": 8.0
+    },
+    "Student_8": {
+      "mcq": 11.0,
+      "short": 14.0,
+      "total": 25.0,
+      "key_derived_mcq": 12.0
+    },
+    "Student_9": {
+      "mcq": 9.0,
+      "short": 19.0,
+      "total": 28.0,
+      "key_derived_mcq": 8.0
+    },
+    "Student_10": {
+      "mcq": 2.0,
+      "short": 14.0,
+      "total": 16.0,
+      "key_derived_mcq": 8.0
+    },
+    "Student_11": {
+      "mcq": 10.0,
+      "short": 28.5,
+      "total": 38.5,
+      "key_derived_mcq": 10.0
+    },
+    "Student_12": {
+      "mcq": 12.0,
+      "short": 19.0,
+      "total": 31.0,
+      "key_derived_mcq": 13.0
+    },
+    "Student_13": {
+      "mcq": 19.0,
+      "short": 24.0,
+      "total": 43.0,
+      "key_derived_mcq": 18.0
+    },
+    "Student_14": {
+      "mcq": 11.0,
+      "short": 21.0,
+      "total": 32.0,
+      "key_derived_mcq": 11.0
+    },
+    "Student_15": {
+      "mcq": 5.0,
+      "short": 8.0,
+      "total": 13.0,
+      "key_derived_mcq": 3.0
+    },
+    "Student_16": {
+      "mcq": 8.0,
+      "short": 9.0,
+      "total": 17.0,
+      "key_derived_mcq": 8.0
+    },
+    "Student_17": {
+      "mcq": 14.0,
+      "short": 24.0,
+      "total": 38.0,
+      "key_derived_mcq": 13.0
+    },
+    "Student_18": {
+      "mcq": 10.0,
+      "short": 5.0,
+      "total": 15.0,
+      "key_derived_mcq": 9.0
+    },
+    "Student_19": {
+      "mcq": 11.0,
+      "short": 3.0,
+      "total": 14.0,
+      "key_derived_mcq": 10.0
+    },
+    "Student_20": {
+      "mcq": 9.0,
+      "short": 14.0,
+      "total": 23.0,
+      "key_derived_mcq": 8.0
+    },
+    "Student_21": {
+      "mcq": 13.0,
+      "short": 18.0,
+      "total": 31.0,
+      "key_derived_mcq": 12.0
+    },
+    "Student_22": {
+      "mcq": 11.0,
+      "short": 15.0,
+      "total": 26.0,
+      "key_derived_mcq": 10.0
+    },
+    "Student_23": {
+      "mcq": 10.0,
+      "short": 13.0,
+      "total": 23.0,
+      "key_derived_mcq": 10.0
+    },
+    "Student_24": {
+      "mcq": 16.0,
+      "short": 20.0,
+      "total": 36.0,
+      "key_derived_mcq": 16.0
+    },
+    "Student_25": {
+      "mcq": 13.0,
+      "short": 14.0,
+      "total": 27.0,
+      "key_derived_mcq": 12.0
+    },
+    "Student_26": {
+      "mcq": 10.0,
+      "short": 11.0,
+      "total": 21.0,
+      "key_derived_mcq": 10.0
+    },
+    "Student_27": {
+      "mcq": 10.0,
+      "short": 15.0,
+      "total": 25.0,
+      "key_derived_mcq": 10.0
+    },
+    "Student_28": {
+      "mcq": 14.0,
+      "short": 13.0,
+      "total": 27.0,
+      "key_derived_mcq": 15.0
+    },
+    "Student_29": {
+      "mcq": 16.0,
+      "short": 24.0,
+      "total": 40.0,
+      "key_derived_mcq": 14.0
+    },
+    "Student_30": {
+      "mcq": 13.0,
+      "short": 20.0,
+      "total": 33.0,
+      "key_derived_mcq": 12.0
+    },
+    "Student_31": {
+      "mcq": 14.0,
+      "short": 21.0,
+      "total": 35.0,
+      "key_derived_mcq": 13.0
+    },
+    "Student_32": {
+      "mcq": 7.0,
+      "short": 17.5,
+      "total": 24.5,
+      "key_derived_mcq": 7.0
+    },
+    "Student_33": {
+      "mcq": 12.0,
+      "short": 15.5,
+      "total": 27.5,
+      "key_derived_mcq": 11.0
+    },
+    "Student_34": {
+      "mcq": 13.0,
+      "short": 18.0,
+      "total": 31.0,
+      "key_derived_mcq": 10.0
+    },
+    "Student_35": {
+      "mcq": 11.0,
+      "short": 12.0,
+      "total": 23.0,
+      "key_derived_mcq": 10.0
+    },
+    "Student_36": {
+      "mcq": 11.0,
+      "short": 13.0,
+      "total": 24.0,
+      "key_derived_mcq": 12.0
+    },
+    "Student_37": {
+      "mcq": 7.0,
+      "short": 15.0,
+      "total": 22.0,
+      "key_derived_mcq": 7.0
+    },
+    "Student_38": {
+      "mcq": 16.0,
+      "short": 18.0,
+      "total": 34.0,
+      "key_derived_mcq": 14.0
+    },
+    "Student_39": {
+      "mcq": 6.0,
+      "short": 20.0,
+      "total": 26.0,
+      "key_derived_mcq": 5.0
+    },
+    "Student_40": {
+      "mcq": 12.0,
+      "short": 16.0,
+      "total": 28.0,
+      "key_derived_mcq": 12.0
+    },
+    "Student_41": {
+      "mcq": 11.0,
+      "short": 15.0,
+      "total": 26.0,
+      "key_derived_mcq": 11.0
+    },
+    "Student_42": {
+      "mcq": 14.0,
+      "short": 26.0,
+      "total": 40.0,
+      "key_derived_mcq": 13.0
+    },
+    "Student_43": {
+      "mcq": 13.0,
+      "short": 20.5,
+      "total": 33.5,
+      "key_derived_mcq": 13.0
+    },
+    "Student_44": {
+      "mcq": 11.0,
+      "short": 21.0,
+      "total": 32.0,
+      "key_derived_mcq": 10.0
+    },
+    "Student_45": {
+      "mcq": 10.0,
+      "short": 12.0,
+      "total": 22.0,
+      "key_derived_mcq": 9.0
+    },
+    "Student_46": {
+      "mcq": 17.0,
+      "short": 21.0,
+      "total": 38.0,
+      "key_derived_mcq": 14.0
+    },
+    "Student_47": {
+      "mcq": 13.0,
+      "short": 18.0,
+      "total": 31.0,
+      "key_derived_mcq": 12.0
+    },
+    "Student_48": {
+      "mcq": 6.0,
+      "short": 11.0,
+      "total": 17.0,
+      "key_derived_mcq": 10.0
+    },
+    "Student_49": {
+      "mcq": 12.0,
+      "short": 14.0,
+      "total": 26.0,
+      "key_derived_mcq": 11.0
+    },
+    "Student_50": {
+      "mcq": 13.0,
+      "short": 22.0,
+      "total": 35.0,
+      "key_derived_mcq": 12.0
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_35",
+  "original_image_id": "ba7a9027cb2258a5",
+  "condition": "blurred",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "SNweVYOatep ~\n\nD) All 6 the mentioned\n\nC). Zero\n\nA). Hamm: Distance\nC). Ph AD\n\nB). Random Forest\nO). Vode\n\nAD tno\n\nC). Scatter plot\n\nOM). Pemts\n\n£). Hean\n\n-|8. @ real number\n10). feature selection\n\nB). STON\n\nc). dime seriee\n\n| B). Logistic fogerenee\"\n\nCos parameters of the HL algorrthom (medel arable)\n\ntH! 2). False\n\n| 0). Pleng diagonal\n|B). 9P/ (Te FP)\n\n\\/6",
+  "processing_duration_ms": 3278,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.558235294117647,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:49:47.557553Z",
+  "language": "en"
+}

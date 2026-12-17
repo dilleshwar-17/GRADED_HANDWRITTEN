@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_37",
+  "original_image_id": "c6c01b8983acd4f6",
+  "condition": "dark",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "ach\n\nLe\n\n2 O«&\nGy A\n5. 8\nA&C\nTOA\n—s\n\nA\n[0.8\nIL, €\n\n3, 6\n\nIe. th C\nIs. fy\n\nloc\n(SL. IB\naoc\n\n14, 6\nPare) Jos. (Ee",
+  "processing_duration_ms": 2374,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4621212121212121,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:50:25.176544Z",
+  "language": "en"
+}

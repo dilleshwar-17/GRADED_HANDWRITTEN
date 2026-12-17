@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_35",
+  "original_image_id": "ba7a9027cb2258a5",
+  "condition": "skewed",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "[.\n| DAN 6 the mentioned\n2. | CP eee\n\n3.] A). Hamm: Distance\n4.10). Both ¥B\n\nS| 5). Random Fone yt\n6] AY Modan.\n=\ng\n4\n\n-| A) Zero\n\n-|C). Scatter plot\n\n1D). Pemts\n\n(0.12). Hean\n\nUB. @ veal num ber\n\n22 N6@ha feasuere Selection\n\n2 | BD). 23S FON\n\n4.| C). dime Serie\n\nC.| B). Legastre 13S FON\n\nIe.) C). pare meters\n\n.)\nq\n)\n\n| O. Blom ai al\n\n| 9). TP / T 4\n/ (T2+ FP)\n\n|B) Se pporl’ vectors\n\nI/é\nOe",
+  "processing_duration_ms": 3932,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5296739130434783,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:49:44.276358Z",
+  "language": "en"
+}

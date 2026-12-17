@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_24",
+  "original_image_id": "76d31a3c784797d5",
+  "condition": "blurred",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "t\n\nA £& om\n\n- Supervised learae nrmg rs a Hype of machme leave’, dhat use the\nlabeled data which means that we haw tp provrte all data even\nrow amd collin amd alto ewpec led ov! wut . Then She mathme wzjlf\ngla process all data seh sith specifre onlorrovithn Viike Imear Begressm\n\now Rwv te fmd the patter» thaf eon veash the Ae Cvpected tuhaly",
+  "processing_duration_ms": 2615,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5311267605633803,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:46:40.400899Z",
+  "language": "en"
+}

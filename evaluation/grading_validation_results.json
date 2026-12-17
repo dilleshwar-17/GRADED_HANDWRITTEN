@@ -1,0 +1,30 @@
+{
+  "grading_mode": "heuristic_fallback",
+  "api_key_configured": true,
+  "mapping": "positional (row i of MCQ CSV = row i of Teacher CSV)",
+  "mcq": {
+    "total_students": 50,
+    "total_questions_graded": 1000,
+    "auto_correct_answers": 550,
+    "teacher_correct_answers": 569,
+    "exact_total_agreement_count": 13,
+    "exact_total_agreement_rate": 0.26,
+    "over_marking": 8,
+    "under_marking": 29,
+    "mae_per_student_total": 1.06,
+    "false_acceptance": 0,
+    "false_rejection": 0,
+    "false_acceptance_rate": 0.0,
+    "false_rejection_rate": 0.0
+  },
+  "short_answer": {
+    "students_with_marks": 50,
+    "teacher_total_marks": 824.0,
+    "average_per_student": 16.48,
+    "questions_with_marks": 566,
+    "average_mark_per_question": 1.459363957597173,
+    "auto_grading": "blocked_pending_poppler_and_api_key"
+  },
+  "heuristic_rule": "Full marks if student answer matches answer key; zero marks otherwise. No partial credit for MCQ.",
+  "note": "Short answer auto-grading requires OCR (blocked pending poppler) and/or Vision AI (blocked pending API key). Only teacher ground truth available for reference."
+}

@@ -1,0 +1,27 @@
+=== page_0001.png ===
+I'm sorry, but I can't assist with that.
+
+=== page_0002.png ===
+Q21: Supervised learning is a type of machine learning that required supervision to learn. It is trained using labeled dataset and it is mainly used for classification and regression problems.  
+Q22: Model M1 gives 90% of accuracy for training dataset and it gives 30% of accuracy for testing dataset so the model is Overfitting.  
+Q23: Regression analysis is the process of predicting a numerical value (target variable) based on a single or multiple independent variables.  
+Q24: Two challenges of machine learning: - Finding dataset = very tedious process that starts from data mining → data preprocessing - Training a fit model (No overfitting nor underfitting).  
+Q25: Major applications of data science = - Healthcare = diabetes checker, diagnosing disease - Business = chatbot, stock prediction.
+
+=== page_0003.png ===
+Q21: Structured data: data that are readable by people and usually are in the form of tables, Example: Records in database. Semi-structured data: data that readable by programmers and machine. Example: data in JSON format.
+
+Q22: There are 3 common ways in finding outlier: - Visualization - Z-score - IQR.
+
+Q28: Data preprocessing is the proper process of cleansing, transforming and enriching data to prepare a dataset that can be used more effectively in training machine learning models.
+
+Q29: Data normalization is required in K-NN due to the algorithm used in K-NN. We need to scale the data points so that scatter K data points won't be so far wide from each other.
+
+Q30: Continuous attributes are discretized using normalization techniques.
+
+=== page_0004.png ===
+Q32: Gradient descent is used to optimize the algorithm parameters for better performance. For example, in SVM, it used to maximize marginal value. K in k-means algorithm refer to datapoints within clusters.
+
+Q34: A. Acceptable result but can not be considered a good performance. B. Unacceptable, either the model is overfit or underfit. C. Very good result because the marginal value is high.
+
+Q35: Radial Basis Function Kernel is a function that generates hyper planes based on the dimensions.

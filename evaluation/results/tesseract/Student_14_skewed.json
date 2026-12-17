@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_14",
+  "original_image_id": "51b1ebbca6d28e50",
+  "condition": "skewed",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "e VY fad) az}. et ca\n\na ee ae\n\n$\n3\n1D.\n|\nu1",
+  "processing_duration_ms": 2154,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5605263157894737,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:43:46.369422Z",
+  "language": "en"
+}

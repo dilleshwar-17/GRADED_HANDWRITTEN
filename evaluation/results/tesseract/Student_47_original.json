@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_47",
+  "original_image_id": "e83bb57e515efe89",
+  "condition": "original",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "We\n\nro\n\n| Tren Ms ssc} sorb ba lene\n\nP\nBY\n\nea 2\n\nCWP SPP Cl rn Fre F BC PMP PHP\n\ndrok requced bs, capt Eee outed do\n\nJuperw \\eoansr % on ok my 40\nSupervued le ™ i he ‘a lana\n\nHoan tLe wood} TW acts (rhe a feocker , the teacher give\nYe potlenn awd predic} sr give He output,",
+  "processing_duration_ms": 3105,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.41784615384615387,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:53:10.835439Z",
+  "language": "en"
+}

@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_18",
+  "original_image_id": "5b16b5734fafaaff",
+  "condition": "blurred",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Lal\n\neS) SOL aE oe Eee\n\n~~ ©\nae :\nZw 5)\nSn pe =. e = SB OBO\n\n-Qxp\n\n4a:\n13.\n4u-\nAS.\n16:\n49-\n\nse\n\nLiu",
+  "processing_duration_ms": 2714,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.33125,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:44:53.209441Z",
+  "language": "en"
+}

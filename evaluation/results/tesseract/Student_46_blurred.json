@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_46",
+  "original_image_id": "e7416006be0b9be0",
+  "condition": "blurred",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "rsieer all ques jim\n\nDd, All of dhe men jioned\n\n2 |B, mini:\n3,19, AN of the mew fiomed .\nQ. yegressias\n\nA. Dec Ko\" dy ec:\n\nS,\n\nG fy \\yointg -\n\n4, g- ’ one\n\n21 A, boa chord *\n\n9 Ic, Vy per e)ones-\n\nlo} B, Mean.\n\n41, B ayeal number -\n12, | C, Feature Selection.\n\nDade. - @",
+  "processing_duration_ms": 2784,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5444444444444444,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:53:01.591518Z",
+  "language": "en"
+}

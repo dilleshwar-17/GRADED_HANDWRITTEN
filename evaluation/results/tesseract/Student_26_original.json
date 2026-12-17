@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_26",
+  "original_image_id": "91a8e0ccb4f800a7",
+  "condition": "original",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "a a\n\nLittle oY No au lo corre lalio\ndevo\nVase 1 4 Qi Stance\nEGY $Sjon\n\nhandom forest\n\nBoo $1114\n\nd\nLeva\nTw n\n\nfant S\n\n= © © pCR ee FB se\n\nMean\nGa yea nium bey\n\nA Gore hong,\n\nc. feature seleclim\nB. veqression\nc. time series\np pb. Log ists? xed\n\nC. porvarn eter 5 of\n\n£5570\"\n\nML algorit hyn Comedel Varia bles)\n\nA. Tree\n\ndrogenal\n\nbp ve (C18, Fm)\n\nC. fag pots\n\nYage bof A",
+  "processing_duration_ms": 3349,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4854761904761905,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:47:02.306612Z",
+  "language": "en"
+}

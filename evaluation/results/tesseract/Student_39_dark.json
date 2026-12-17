@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_39",
+  "original_image_id": "cd5ec359b2254fe4",
+  "condition": "dark",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "AVF eoae\n\nice\n\ne Of\n\n=\n\nEldtoes bo ct sas = =\n\no\n2\n\n=}\n>\n\nWy. C\n\nis. D\n\n{e.c\n\nK\nec\n\\9.8\n\nao. C",
+  "processing_duration_ms": 2207,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.47857142857142854,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:51:00.833580Z",
+  "language": "en"
+}

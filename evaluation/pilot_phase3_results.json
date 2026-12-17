@@ -1,0 +1,20 @@
+{
+  "examination_id": 8,
+  "examination_title": "Phase 3 Five Student Pilot",
+  "students_tested": 5,
+  "pilot_students": [
+    "Student_13",
+    "Student_18",
+    "Student_29",
+    "Student_03",
+    "Student_48"
+  ],
+  "tesseract_version": "5.5.3.20260724",
+  "vision_ai_version": "gpt-4o-mini",
+  "vision_ai_client_available": true,
+  "constraints": {
+    "poppler_missing": true,
+    "openai_api_key_placeholder": true
+  },
+  "timestamp": 1796971345.1987615
+}

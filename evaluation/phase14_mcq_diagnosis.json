@@ -1,0 +1,436 @@
+{
+  "students": 50,
+  "questions": 1000,
+  "mapping_consistency": {
+    "answers_matched": 988,
+    "answers_total": 1000,
+    "match_rate": 0.988,
+    "mismatched_rows": [
+      {
+        "row": 45,
+        "student_id": "1101901070",
+        "teacher_id": "Student_46",
+        "matches": 17
+      },
+      {
+        "row": 47,
+        "student_id": "1101901074",
+        "teacher_id": "Student_48",
+        "matches": 17
+      }
+    ]
+  },
+  "grading": {
+    "exact_agreement": 13,
+    "exact_agreement_rate": 0.26,
+    "mae": 1.06,
+    "error_categories": {
+      "under_marked_total": 29,
+      "over_marked_total": 8,
+      "missing_student_answer": 12,
+      "invalid_student_answer": 1
+    }
+  },
+  "per_student": [
+    {
+      "row": 0,
+      "student_id": "1101901107",
+      "teacher_id": "Student_1",
+      "auto_mcq": 11,
+      "teacher_mcq": 12.0,
+      "diff": -1.0
+    },
+    {
+      "row": 1,
+      "student_id": "1101901111",
+      "teacher_id": "Student_2",
+      "auto_mcq": 12,
+      "teacher_mcq": 10.0,
+      "diff": 2.0
+    },
+    {
+      "row": 2,
+      "student_id": "1101901114",
+      "teacher_id": "Student_3",
+      "auto_mcq": 10,
+      "teacher_mcq": 11.0,
+      "diff": -1.0
+    },
+    {
+      "row": 3,
+      "student_id": "1101901109",
+      "teacher_id": "Student_4",
+      "auto_mcq": 16,
+      "teacher_mcq": 15.0,
+      "diff": 1.0
+    },
+    {
+      "row": 4,
+      "student_id": "1101901108",
+      "teacher_id": "Student_5",
+      "auto_mcq": 11,
+      "teacher_mcq": 11.0,
+      "diff": 0.0
+    },
+    {
+      "row": 5,
+      "student_id": "1101901105",
+      "teacher_id": "Student_6",
+      "auto_mcq": 14,
+      "teacher_mcq": 15.0,
+      "diff": -1.0
+    },
+    {
+      "row": 6,
+      "student_id": "1101901112",
+      "teacher_id": "Student_7",
+      "auto_mcq": 8,
+      "teacher_mcq": 9.0,
+      "diff": -1.0
+    },
+    {
+      "row": 7,
+      "student_id": "1101901103",
+      "teacher_id": "Student_8",
+      "auto_mcq": 12,
+      "teacher_mcq": 11.0,
+      "diff": 1.0
+    },
+    {
+      "row": 8,
+      "student_id": "1101901113",
+      "teacher_id": "Student_9",
+      "auto_mcq": 8,
+      "teacher_mcq": 9.0,
+      "diff": -1.0
+    },
+    {
+      "row": 9,
+      "student_id": "1101901077",
+      "teacher_id": "Student_10",
+      "auto_mcq": 8,
+      "teacher_mcq": 2.0,
+      "diff": 6.0
+    },
+    {
+      "row": 10,
+      "student_id": "1101901052",
+      "teacher_id": "Student_11",
+      "auto_mcq": 10,
+      "teacher_mcq": 10.0,
+      "diff": 0.0
+    },
+    {
+      "row": 11,
+      "student_id": "1101901049",
+      "teacher_id": "Student_12",
+      "auto_mcq": 13,
+      "teacher_mcq": 12.0,
+      "diff": 1.0
+    },
+    {
+      "row": 12,
+      "student_id": "1101901071",
+      "teacher_id": "Student_13",
+      "auto_mcq": 18,
+      "teacher_mcq": 19.0,
+      "diff": -1.0
+    },
+    {
+      "row": 13,
+      "student_id": "1101901058",
+      "teacher_id": "Student_14",
+      "auto_mcq": 11,
+      "teacher_mcq": 11.0,
+      "diff": 0.0
+    },
+    {
+      "row": 14,
+      "student_id": "1101901086",
+      "teacher_id": "Student_15",
+      "auto_mcq": 3,
+      "teacher_mcq": 5.0,
+      "diff": -2.0
+    },
+    {
+      "row": 15,
+      "student_id": "1101901020",
+      "teacher_id": "Student_16",
+      "auto_mcq": 8,
+      "teacher_mcq": 8.0,
+      "diff": 0.0
+    },
+    {
+      "row": 16,
+      "student_id": "1101901021",
+      "teacher_id": "Student_17",
+      "auto_mcq": 13,
+      "teacher_mcq": 14.0,
+      "diff": -1.0
+    },
+    {
+      "row": 17,
+      "student_id": "1101901082",
+      "teacher_id": "Student_18",
+      "auto_mcq": 9,
+      "teacher_mcq": 10.0,
+      "diff": -1.0
+    },
+    {
+      "row": 18,
+      "student_id": "1101901025",
+      "teacher_id": "Student_19",
+      "auto_mcq": 10,
+      "teacher_mcq": 11.0,
+      "diff": -1.0
+    },
+    {
+      "row": 19,
+      "student_id": "1101901069",
+      "teacher_id": "Student_20",
+      "auto_mcq": 8,
+      "teacher_mcq": 9.0,
+      "diff": -1.0
+    },
+    {
+      "row": 20,
+      "student_id": "1101901083",
+      "teacher_id": "Student_21",
+      "auto_mcq": 12,
+      "teacher_mcq": 13.0,
+      "diff": -1.0
+    },
+    {
+      "row": 21,
+      "student_id": "1101901024",
+      "teacher_id": "Student_22",
+      "auto_mcq": 10,
+      "teacher_mcq": 11.0,
+      "diff": -1.0
+    },
+    {
+      "row": 22,
+      "student_id": "1101901033",
+      "teacher_id": "Student_23",
+      "auto_mcq": 10,
+      "teacher_mcq": 10.0,
+      "diff": 0.0
+    },
+    {
+      "row": 23,
+      "student_id": "1101901019",
+      "teacher_id": "Student_24",
+      "auto_mcq": 16,
+      "teacher_mcq": 16.0,
+      "diff": 0.0
+    },
+    {
+      "row": 24,
+      "student_id": "1101901043",
+      "teacher_id": "Student_25",
+      "auto_mcq": 12,
+      "teacher_mcq": 13.0,
+      "diff": -1.0
+    },
+    {
+      "row": 25,
+      "student_id": "1101901022",
+      "teacher_id": "Student_26",
+      "auto_mcq": 10,
+      "teacher_mcq": 10.0,
+      "diff": 0.0
+    },
+    {
+      "row": 26,
+      "student_id": "1101901035",
+      "teacher_id": "Student_27",
+      "auto_mcq": 10,
+      "teacher_mcq": 10.0,
+      "diff": 0.0
+    },
+    {
+      "row": 27,
+      "student_id": "1101901044",
+      "teacher_id": "Student_28",
+      "auto_mcq": 15,
+      "teacher_mcq": 14.0,
+      "diff": 1.0
+    },
+    {
+      "row": 28,
+      "student_id": "1101901037",
+      "teacher_id": "Student_29",
+      "auto_mcq": 14,
+      "teacher_mcq": 16.0,
+      "diff": -2.0
+    },
+    {
+      "row": 29,
+      "student_id": "1101901026",
+      "teacher_id": "Student_30",
+      "auto_mcq": 12,
+      "teacher_mcq": 13.0,
+      "diff": -1.0
+    },
+    {
+      "row": 30,
+      "student_id": "1101901051",
+      "teacher_id": "Student_31",
+      "auto_mcq": 13,
+      "teacher_mcq": 14.0,
+      "diff": -1.0
+    },
+    {
+      "row": 31,
+      "student_id": "1101901088",
+      "teacher_id": "Student_32",
+      "auto_mcq": 7,
+      "teacher_mcq": 7.0,
+      "diff": 0.0
+    },
+    {
+      "row": 32,
+      "student_id": "1101901068",
+      "teacher_id": "Student_33",
+      "auto_mcq": 11,
+      "teacher_mcq": 12.0,
+      "diff": -1.0
+    },
+    {
+      "row": 33,
+      "student_id": "1101901064",
+      "teacher_id": "Student_34",
+      "auto_mcq": 10,
+      "teacher_mcq": 13.0,
+      "diff": -3.0
+    },
+    {
+      "row": 34,
+      "student_id": "1101901057",
+      "teacher_id": "Student_35",
+      "auto_mcq": 10,
+      "teacher_mcq": 11.0,
+      "diff": -1.0
+    },
+    {
+      "row": 35,
+      "student_id": "1101901056",
+      "teacher_id": "Student_36",
+      "auto_mcq": 12,
+      "teacher_mcq": 11.0,
+      "diff": 1.0
+    },
+    {
+      "row": 36,
+      "student_id": "1101901047",
+      "teacher_id": "Student_37",
+      "auto_mcq": 7,
+      "teacher_mcq": 7.0,
+      "diff": 0.0
+    },
+    {
+      "row": 37,
+      "student_id": "1101901055",
+      "teacher_id": "Student_38",
+      "auto_mcq": 14,
+      "teacher_mcq": 16.0,
+      "diff": -2.0
+    },
+    {
+      "row": 38,
+      "student_id": "1101901095",
+      "teacher_id": "Student_39",
+      "auto_mcq": 5,
+      "teacher_mcq": 6.0,
+      "diff": -1.0
+    },
+    {
+      "row": 39,
+      "student_id": "1101901060",
+      "teacher_id": "Student_40",
+      "auto_mcq": 12,
+      "teacher_mcq": 12.0,
+      "diff": 0.0
+    },
+    {
+      "row": 40,
+      "student_id": "1101091091",
+      "teacher_id": "Student_41",
+      "auto_mcq": 11,
+      "teacher_mcq": 11.0,
+      "diff": 0.0
+    },
+    {
+      "row": 41,
+      "student_id": "1101901092",
+      "teacher_id": "Student_42",
+      "auto_mcq": 13,
+      "teacher_mcq": 14.0,
+      "diff": -1.0
+    },
+    {
+      "row": 42,
+      "student_id": "1101901061",
+      "teacher_id": "Student_43",
+      "auto_mcq": 13,
+      "teacher_mcq": 13.0,
+      "diff": 0.0
+    },
+    {
+      "row": 43,
+      "student_id": "1101901023",
+      "teacher_id": "Student_44",
+      "auto_mcq": 10,
+      "teacher_mcq": 11.0,
+      "diff": -1.0
+    },
+    {
+      "row": 44,
+      "student_id": "1101901063",
+      "teacher_id": "Student_45",
+      "auto_mcq": 9,
+      "teacher_mcq": 10.0,
+      "diff": -1.0
+    },
+    {
+      "row": 45,
+      "student_id": "1101901070",
+      "teacher_id": "Student_46",
+      "auto_mcq": 14,
+      "teacher_mcq": 17.0,
+      "diff": -3.0
+    },
+    {
+      "row": 46,
+      "student_id": "1101901065",
+      "teacher_id": "Student_47",
+      "auto_mcq": 12,
+      "teacher_mcq": 13.0,
+      "diff": -1.0
+    },
+    {
+      "row": 47,
+      "student_id": "1101901074",
+      "teacher_id": "Student_48",
+      "auto_mcq": 10,
+      "teacher_mcq": 6.0,
+      "diff": 4.0
+    },
+    {
+      "row": 48,
+      "student_id": "1101901040",
+      "teacher_id": "Student_49",
+      "auto_mcq": 11,
+      "teacher_mcq": 12.0,
+      "diff": -1.0
+    },
+    {
+      "row": 49,
+      "student_id": "1101901093",
+      "teacher_id": "Student_50",
+      "auto_mcq": 12,
+      "teacher_mcq": 13.0,
+      "diff": -1.0
+    }
+  ]
+}

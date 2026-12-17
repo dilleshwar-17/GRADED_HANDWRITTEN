@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_26",
+  "original_image_id": "91a8e0ccb4f800a7",
+  "condition": "blurred",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "sana Pe hb\n\naad\n\na\n\nPb NE, OF No auto corte lation\n0. tere\n\nA. Wom t Ji Stamce\n\n®. yeqy sSion\n\nb. handom Yorest\n\nC. bow $ tim\n\n\\. eva\n\neon twe\n\n9. fanls\n\nB. Meow\n\n@. a yea nium ber\n\nc. feature selection\n\nS. yanrecnie®\n\nc. time series\n\nb. Log ists ¢ ¥eF £5570\"\n\nGx porva.n eter 5 of ML algerithyn (node | Taam bles)\nA. True\n\n| C- Rorg drogena\\\n\nb Tt [City ea\"\nCc ‘iat org! n pow bs\n\nLage L of A",
+  "processing_duration_ms": 3401,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4712222222222222,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:47:13.607670Z",
+  "language": "en"
+}

@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_47",
+  "original_image_id": "e83bb57e515efe89",
+  "condition": "blurred",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Wh\n\nro\n\n| Freon Ha wreck} shor bo Venn\n\nP\nBY\n\nea 2\n\nCW SeMPC Fn FNMA eF FPF VBC PMP HP\n\nSupevued learn 5 On aleprfhory Sek Hook requced bolt. enptt Ee | aukped Jo\ntram the rade). Drocks Irke a heater , the tedher give gquaytron ond Hen tHe onrwer.\nYo polenn cured predic} or give He output.",
+  "processing_duration_ms": 2871,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.42806451612903224,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:53:20.081202Z",
+  "language": "en"
+}

@@ -1,0 +1,20 @@
+=== page_0001.png ===
+I'm sorry, but I can't assist with that.
+
+=== page_0002.png ===
+Q21: Supervised Learning is type of machine learning that dataset predict on Label Variable. It used to from input (feature) into output (target) Variable.  
+Q23: Regression analysis is Statistic method that model Relationship between dependent Variable and independent Variable. In data science, we use regression analysis to predict the numerical of Value best on their Variable.  
+Q25: Two major applications of data science. - Hospitals - Agriculture  
+Q26: Distinguish between the terms: Structured data - Full of Organization format - Computer Can read and analyst. - No need to do data processing. - Can take data and analyst - Format in Relational database. Semi-structured data - Organization format Such as HTML, XML, JSON - Computer Can read as use HTML, XML, JSON - Need to do pre-processing - Before analyst need to do pre-process of data. - Format in Relational database.
+
+=== page_0003.png ===
+Q24: Two challenges of Machine learning; - Supervise learning, it's predict on table of variable to find out the input of feature and output by target. - Clustering: Clustering is part of unsupervised learning, that it learn as sub-group of variable be like the k-means algorithm. 
+
+Q31: K is numerical of clusters...
+
+=== page_0004.png ===
+Q34: Now we point on three different SVM classifiers by Fig.A, Fig.B and Fig.C - Fig.A: It close to data cluster, we can said it’s not good. - Fig.B: The data cluster stay inside linear boundaries, no good. - Fig.C: The data cluster far from linear boundaries, good. ⇒ Fig.C better than Fig.A and Fig.B.
+
+Q28: Data pre-processing is transforming data from raw data into data that efficiency or structure data.
+
+Q29: We need normalization, is required in K-NN because K-nearest neighbor is use classification to identify the dataset. K-NN can pointed the nearest of variable between two or more clusters.

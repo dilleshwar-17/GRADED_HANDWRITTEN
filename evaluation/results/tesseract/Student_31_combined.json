@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_31",
+  "original_image_id": "a6fac7648dd8d4e8",
+  "condition": "combined",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "ee\n\nAo\n\nClaes Ve\n\n3. A 9. B\n\nnO L0-C\n\n5. B\n\n6. ht\n\n+ KA\n\nig. C\n\nJ. a\n\njo. B\n\nuw. B\n\npie\n\n13. B\n\nie. G\n\nis: &\n\nic. €\n\neee. |\n4",
+  "processing_duration_ms": 2961,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5671052631578948,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:48:42.257075Z",
+  "language": "en"
+}

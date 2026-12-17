@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_24",
+  "original_image_id": "76d31a3c784797d5",
+  "condition": "dark",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "RA LE eS oe\n\n20.\n\nSCS a ey igs Ee\nwD\n\n; Supervised learae nrg 5 a Hype py RS ee ee ae\nlabeled daty\n\nrow omd column amd alyo erepec ted ov! uf then the\nchart process all data sel sith spectfre\n\nwhith macoms thak we haw provrle all dala even\n\nmathme ax!\nalyrorithyn B like Imear Aegress im\nnN Rwy te Ima the palferr, thad em reach he be Cupected Sahay",
+  "processing_duration_ms": 2908,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4901315789473684,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:46:34.608684Z",
+  "language": "en"
+}

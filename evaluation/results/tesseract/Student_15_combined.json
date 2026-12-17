@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_15",
+  "original_image_id": "55813eee8ea9d944",
+  "condition": "combined",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "na\n\nbed eto.\neo} 20\nTGs\nbe C\nCs is. B\n; GG\nc.® iy. B\n2.0 19, €\n4.9 20.8\n0. ®\n\na Supervised se 1 prediction loase ow \\alle sldds\not the ‘np eatso) onde dre cutput (fexget)\n\nBS. Q waspr applicakion A date science\n\ns Lmoge xeconiztion\n\n- neural EP ite Processing,",
+  "processing_duration_ms": 3356,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.411864406779661,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:44:12.188475Z",
+  "language": "en"
+}

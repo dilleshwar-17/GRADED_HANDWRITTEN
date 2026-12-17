@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_45",
+  "original_image_id": "e3dfee5b42ba3b96",
+  "condition": "blurred",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "pye\n\nS PR ea cre OFT FTHOQO HY Vw VY\n\nSPSS &SOOHHODHS OO\n\nBoye cd ; Val, Serence",
+  "processing_duration_ms": 2411,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.401,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:52:45.187619Z",
+  "language": "en"
+}

@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_15",
+  "original_image_id": "55813eee8ea9d944",
+  "condition": "skewed",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "+\n\n1.9 HB\n\n2.7 eG\n\n3. B '3.8\n\nLC nes\n\n6b 1S. B\n\n. NGG,\n6. %) iy. B\n7. A ;\ng.0 ae\n9.9 240. B\n10. B\n\nal. Super vised \\eorwing is a wedol hoy prediction loase ow lao hilly\nof the Awpuk (feokuse) and Ye cukpect (Toxgek)\n\nBS. 2 mayor applicakion F dda science\n\n- Lmoge ve coniztion\n\n- neural apnea alae,",
+  "processing_duration_ms": 3211,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5158571428571429,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:44:02.681069Z",
+  "language": "en"
+}

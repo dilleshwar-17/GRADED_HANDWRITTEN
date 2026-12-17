@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_22",
+  "original_image_id": "68622bdd43848e17",
+  "condition": "blurred",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "\\-\\\n\n44.8\n12.6\n13.8\n$6.6\n46° 7A\n16.G\n472\n4%,\n\n4g,\n\n20.C\n\n@®V9 POO\nPH\n\n1D AHOMS WW\nip PD\n\nfe)\n\nSupervised learnmg is the medere Imgage of al gortn\nmodelthat areads, Frew caput & pat bat; giving fo input 40\nmachine onch cue predict the output and keep gerry antl get\nhigh level ob the expt:\n\n(29) Begression aralysis 3s the process OP machine learnincy, Lok\nare is 4o ~understandy learn ng, oma ding de selaghei:,\n-shio of Aabar\n\n@ Wecan use outlier delection.\n\n@8). Mota normadlzation iS requiresin k-WN becasue a 7S\nprocets of preparot* 1 Ghich hep Oppemi2e the Atfealt\nTiel dota into orm scale .",
+  "processing_duration_ms": 3886,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5254954954954955,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:46:07.632202Z",
+  "language": "en"
+}

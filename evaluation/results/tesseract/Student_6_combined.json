@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_6",
+  "original_image_id": "2b0fe776e380a75e",
+  "condition": "combined",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "ey 6. ee oe\ni2. 0 +8 ay ee\nes qe 15.% aoe\noe BR 3.9 jy. C 13. A\nSC AO, ® 45.8 £0)\n&\n\n7 Answer: Ahe Questions -\n\n24. Supervised learning 3 ty pe ef machine lear ning\nalgorithm that takes one or more Input variables\nho predic Aho outcome. Tk 1 trained om labeled data.\nMe common supecvited learning wmetheds are Wear ert Neigh\nNeiqhber , Naive Bayes , Deciston Tree, Linear Teqression,..\nBY. Deta- preprocessing is the First and most important\nstep Mm Machine \\eavning . Vhe quality of the outcome\ncS good depends on the date Pre processing Dede\nData - proprocessiy TS @ mHewod uilack the late scientist\nuses to check Coy relationship eon\noe ee ae Ben trim wing null val\n\nThen, sample and yeduce deta\n\nstructure of the date,\nues, changing data Type\n\ndimension , trans foc deta\n\nPeer, law 46 high level , adding and enlameing the data\nana Finally split data inte 0 Loy AG, and testing.",
+  "processing_duration_ms": 5016,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5963529411764705,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:41:40.315701Z",
+  "language": "en"
+}

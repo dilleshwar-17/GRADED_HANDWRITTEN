@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_47",
+  "original_image_id": "e83bb57e515efe89",
+  "condition": "noisy",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Lae\n\nroa\n\n| Suparvied pa\n\nFrew Ya yoke} stork hg Vane\n\nCw SSC ras © es © © = Se ec\n\nP\nae\n\nQQ\n\ndrok requced bot. capt aed outed do\n\n5 an aleprflony beak\nquay rem ond Hen He onrner,\n\nHoan the wood} TW acts (rhe a feocker , the teacher geet\nYe potlenn oud predic} or give He outpub.",
+  "processing_duration_ms": 3522,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4358730158730159,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:53:23.606574Z",
+  "language": "en"
+}

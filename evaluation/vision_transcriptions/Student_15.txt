@@ -1,0 +1,18 @@
+=== page_0001.png ===
+Q21: supervised learning is a model for prediction base on label of data of the input (feature) and the output (target)  
+Q25: 2 major application of data science - Image recognition - neural language processing
+
+=== page_0002.png ===
+Q27: we can find outlier of data sets, by using some technique such as 2-scene or plot it into graph.  
+Q29: data normalization required in K-NN because it's process to transfer data into a smaller range.  
+Q22: by seeing the result of MI we can say that this model is not reliable and not accuracy in real-time data, since it is get high accurately only with the train data, but get very low accuracy with testing data.  
+Q26: distinguish between the terms. structured data - well structure data format in row and column - understandable - easy to take time; semi-structured data - some parts are structured and some parts are not - data in the row and column but some in JSON.  
+Q28: data pre-processing is a process to cleaning our data set.  
+Q24: Elucidate any two challenges of machine learning - the accuracy difference experiment in algorithm - difficulty to find a suitable data sets.
+
+=== page_0003.png ===
+Q23: regression analysis is a superies learning use to predict the Continuous values.  
+Q34: comment on the performance of the classifiers. the first and the third classifiers, we can clearly see that SVM was completely split the data into 2 class without data remaining but the second classifiers, we see that we lost 1 data type of each class when we split it cut.
+
+=== page_0004.png ===
+I'm sorry, but I can't assist with that.

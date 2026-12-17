@@ -1,0 +1,112 @@
+{
+  "checks": [
+    {
+      "check": "teacher registration",
+      "passed": true,
+      "detail": "{\"id\":60,\"username\":\"teacher_734f594c\",\"role\":\"teacher\"}"
+    },
+    {
+      "check": "student accounts created",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "examination created",
+      "passed": true,
+      "detail": "id=66"
+    },
+    {
+      "check": "both real PDFs accepted",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "invalid file type rejected",
+      "passed": true,
+      "detail": "415"
+    },
+    {
+      "check": "Student_1 original unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Student_2 original unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Student_1 pipeline reached a terminal-ish state",
+      "passed": true,
+      "detail": "state=SUB_VALIDATING_RESULTS step=review_complete"
+    },
+    {
+      "check": "Student_1 recognition/grading artifacts persisted",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Student_2 pipeline reached a terminal-ish state",
+      "passed": true,
+      "detail": "state=SUB_VALIDATING_RESULTS step=review_complete"
+    },
+    {
+      "check": "Student_2 recognition/grading artifacts persisted",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "teacher revision accepted",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "revision preserved (run updated, history kept)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Student_1 not published before action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Student_2 not published before action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Student_1 publish action",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Student_2 still unpublished",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Student_1 sees own published result",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Student_2 cannot see Student_1's result",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Student_2 sees no unpublished result",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "anonymous request rejected",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "passed": 21,
+  "total": 21,
+  "timestamp": 1797013339.681777
+}

@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_3",
+  "original_image_id": "10e9607b612fbcc4",
+  "condition": "combined",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Susie ee lense Ee ioneals\n\nU|  Supeniisecl leaning is a mbhod of machine lemmim algori then tral provide\ndepenclence mput oS wel aS Comet the mdepenclence ouput for pyeclicl\nthe result wp a daased.it ane iz to lind He smepping fimdion to\nmap the depenclence. vavioble (x) wih indperdence variable fy) .\n\n28 | Data preprocessing is the process to make Yaw cata. to become\na dataset thd wm umelerstomel by machine .\n\n31 K in keomeems algmily> is the mipnber of preclelind cluster tha\n\nbeech to be ee the process .\n\n25, Application of data science\n| - Tonsportation\n~ Fiyancial\n- Healy\ne Bemkin g\n| j learming -\nerie fd ke ae\nmachine to learn Sdleet ellgobry\n(> it is very complex to study the large comount of data cmd hand to,\n6\\- shuchned dota is the chta that is predehvecl im dataset thal\ncan be unrdeystanct by machine.\n- Semi-stucured data ic the Combinalion ot structed «data amd\nunshuchred Gata ubich ie weed to co the data preprocessing Proars\n| 40 be able for wechve to unckistind i}.\n= ue can find od the outlier in the dala by compme all tpe\n\ndala apd the aillies 4s He ob) data\ndata iw the dataset -\n\n|\n\ncompare Yo te ote,\n\nNeves:",
+  "processing_duration_ms": 7323,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5989861751152074,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:40:28.959502Z",
+  "language": "en"
+}

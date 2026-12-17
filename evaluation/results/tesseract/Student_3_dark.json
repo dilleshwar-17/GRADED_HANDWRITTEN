@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_3",
+  "original_image_id": "10e9607b612fbcc4",
+  "condition": "dark",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "dl ‘pense learning iS a method of machine leernin algori then Tred provide\ndependence imput aS well as Comet the mdepenclence output — foy prechich\nthe result wy a daasd.it arm iz to tind Ye areppiney himelion to\nmap the depenclence variable tx) with wrdeperdemce variable (y) .\n\n13 | Data preprocessing is the pvocess to make raw cata to become\n\na dataset thet cm umelerstomel by machine .\n\n31 | Kk in komecms algmi thy is the minnber of preclelincl — eluster Yoel\n|\n\nneecl to be we W the process .\n\nww Application of dala science\n\n|= Wonsportation\n\n~ Fiyancial\n\n| > Health\n\n|~ Bemkin g .\nLu Challenge of machine leorming\n\n| Post ot the data are Yaw SO itis cliffic!t orel take time tov\n\n| machine to lean Select cllgorMomy\n(= Tt is very complex to stuclg the large comount of data cmd honed fo\n6 - stuelured dala is the chtta that is predefivecl im dataset thal\ncan be unrdleystoncl by machine.\n Semi-stucuved data ie the Combimalion ot — stucted data ond\n| uystruchted dala which is veel to co the dala preprocessing proan\nto be able for machine to uonclastindl i? «\n(eel ea the: outliey jn the deta by compare all te\n\nLt We can\ndata. and the owtlion is the abnormal clata\ndata wm the dataset\n\neran Te le the ober\n\nIe px",
+  "processing_duration_ms": 5201,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5617167381974248,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:40:05.684711Z",
+  "language": "en"
+}

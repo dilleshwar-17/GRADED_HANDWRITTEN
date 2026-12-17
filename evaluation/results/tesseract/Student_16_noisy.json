@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_16",
+  "original_image_id": "5844fcf7eddefa1e",
+  "condition": "noisy",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "nS a\niS)\n\nSO a ee.\nOb Go Ce De > 2 ©\n\n5\n\n=\nGPO se © Sf 0 SF Oe\n\nai, Supervised learning is a machine Leorning algo rith\nwhich we give labeled data as input and expect\n\noutput as prediclfon we wont.\n\n\\ tokal 3",
+  "processing_duration_ms": 3054,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5452,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:44:25.634736Z",
+  "language": "en"
+}

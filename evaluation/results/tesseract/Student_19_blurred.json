@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_19",
+  "original_image_id": "5c673b9847d2427a",
+  "condition": "blurred",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Answer cdl Qoa} Ton\n\n1.8 4, B\n2h AQ.c\n3A Js. &\nuh ly.e\ns } IS. B\nG.c NIG: «\n1h 17.4\n%.u 12.0\ng-A 19. ®\nio.B au.\n\nAnswer all Question\nQI. Goperussed Learnmg, 15 Yoo Machine Laearning algorithns\nm whidr dalases 1> labe\\ for Ye model co al tt have\nhos the baxgch te predick .\n29. Mode Mh Seem to be overt rtted Yaals Lhe reason\nYaok is oo wal IN predict the data on He dun set\nWpwevey st’ so vorly pred ret what Mey haven? train\nwhreh tS net aoe (oy veal time predrctron,\n2D. Reararsion analysrs rs phe process of cho Gina,\nand Ped ocrng, Phe Feature rm the dataset so Ha} rt\ncan trcrense dhe accuracy of Ye ML model. (/,)",
+  "processing_duration_ms": 3716,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5602290076335877,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:45:13.724031Z",
+  "language": "en"
+}

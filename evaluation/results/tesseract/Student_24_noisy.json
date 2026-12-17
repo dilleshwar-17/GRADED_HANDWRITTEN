@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_24",
+  "original_image_id": "76d31a3c784797d5",
+  "condition": "noisy",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Shee ee\n\noo)\n= 8 Ch Gps |\nwD\n\nxe]\nS\n\n21. supervised learae ning ms a type of machme leave, that use the\n\nlabeled data sineh meas thal we han to provrle all data even\nrew om colimn amd alto erpectd vi} put - hen Ne mathme azI/\nstare fe ee all ate se with specifre alyrorithn ¥ Jie Imear Begress ey\n\nwr Ban te Ind the patton haf em veash the the evpeched mujeg",
+  "processing_duration_ms": 3176,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.509746835443038,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:46:43.581160Z",
+  "language": "en"
+}

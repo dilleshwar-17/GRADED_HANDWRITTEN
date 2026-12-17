@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_27",
+  "original_image_id": "941f0abf70624cb3",
+  "condition": "noisy",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Sf.\nde].\n17].\n\nSolution\n\n9D. Nl of the mentioned\n\nG., Zev0\n\na i Harring Distance\n\n- C - Bott Nass\nB—Lynem regression M » Deeision tree\n\nhele B > BaqqmZ\nhzere B : one\n\nB Pre chatt 9 ~ Seatter clot\n\n- Dibawes 9 > pot\n\neo (lean\n\na veal Number\n. Feature selection\n\nReg vessia)\n\n. firme sees\nBb Logeistie vegyession\n\nCG. pararnetey o4 the Mi algovithm (med e4 variable)\n\nA hue\nen)",
+  "processing_duration_ms": 3294,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.44723684210526315,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:47:37.807423Z",
+  "language": "en"
+}

@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_36",
+  "original_image_id": "c59941898efb48c4",
+  "condition": "noisy",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "a>)\n=\nme\nSs\na\n\nde. AA. D\nEEAG ier 0\noo © 12.8\nee AG e\nSee IS ay\nCis Cee\nte re\nbe Ni ete\nGua 2) ROT.\nA65 B 20.\n\nAl. Supervised Leow ning ws a type of mache leavring phos ae\nhas Wehael Ante input apps vwelke depenclenct es order +6\n\n(\n\nind the output. There ts fectcher that dehy which data hat te\n\nbe thpedted ana ubtch lala 8 nof Example thelucles: decisron trees,\n\n29. A medel M4 gw 09% £ accuracy Ay draroing cdasel\nanel rf Give 207 of accuracy dov teating tae |\nCommen/ on mede/ My .\n\n=\nlarning detasef hay preper pat La hees\n\n‘a Teton Ge\nJ Catasef bw ee\n7 a tnpad valtey\n\npage- 4",
+  "processing_duration_ms": 4833,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4569767441860465,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:50:16.414252Z",
+  "language": "en"
+}

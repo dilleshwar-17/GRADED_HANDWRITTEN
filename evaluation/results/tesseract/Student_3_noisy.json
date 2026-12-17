@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_3",
+  "original_image_id": "10e9607b612fbcc4",
+  "condition": "noisy",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "u | Supenisee] leaming is a mehod of machine lenin algori then Phat provide\ndependence mput as well aS Comet the mdepenclencze output for preclicly\nthe vesut im a daasd i aim it to tind Ye mapping imclion to\nyap the depenclence. variable tx) wih irdeperdence variable (y) .\n\n28 | Dala preprocessing is the process to make raw data te become\n\na data set the? com uopeler stormed by machine .\n\n31 | K in keomecms algmi thn is the winnber of preclefinel cluster — Yad\n\nGeel jor be USE th he proceess\n\nww Ppplication of data science\n\nPs Womsportation\n\n~ Fiyancial\n\n| > Healy\n\n2 Bemkin g .\nLu) Challenge of ymachin€ learming -\n\n|. most of the cha are vaul So itis dite arel take time tov\n\n| machine to lear Select cdlgorMoyy.\n\n| > it is very complex to Slucly te large crmount of data cnr hovel to\n6 - shuclured dala is the chtta that is precdetivecl im dataset thal\ncon be understand by machine.\n- Semi -stucturved data ic the Combinalion ot shuctned «data avd\n| ustrucheted data which is veel to co the dala preprocessing proan\n| to be able for wachime to unchistrred it.\n| Toc oan the outlier jin the deta by compare all He\n\nLF) We can\ndala. and the outlier is the abnormal cata\ndata ip the dataset\n\nBg OMe le the ober\n\nVe hes",
+  "processing_duration_ms": 6093,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5934599156118143,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:40:21.632138Z",
+  "language": "en"
+}

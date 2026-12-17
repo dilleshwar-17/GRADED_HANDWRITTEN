@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_6",
+  "original_image_id": "2b0fe776e380a75e",
+  "condition": "original",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "IX. McQ\n\n| 9 & en ik\nee = 125% At. B\nly D ee r>.% 3. %\na bd idee —\n5.¢ 10.8 45.0 20. C\n\nG.\nIL. Answee Abe questions -\n\nQA. Supervised learning is a ty pe of machine lear ning\n\nalgorithm that takes one or mare Input variables\n\nto predich the outcome. Th ts trained on labeled data.\nMe common supervised \\earning metheds are Wear ert Neigh\nNeighbor , Naive Bayes , Decisfon “Vree , Linear regression...\n\n8%. Doka- preprocessing is the Firet and most important\n\nstep m Machine \\earning . ‘Vhe quality of the cuctoome\nTs goed depends on the date: preprocessing Bate p\n\nPata - preprocessing is amethod which the data scientist\nase to check Coy relationship and structure of the date,\n\nFemoving oy den trimming nul\\ values, changing data a\n\nThen, sam ple ant yeduce deta dimension | trons form let\n\nfay OM lo + i A i\n< w to Wigh \\evel , adding and enhancing the data\n\nand Finally split data inte Q Lor Tein, and testing",
+  "processing_duration_ms": 4894,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.6559550561797752,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:41:15.312679Z",
+  "language": "en"
+}

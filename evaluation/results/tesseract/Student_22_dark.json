@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_22",
+  "original_image_id": "68622bdd43848e17",
+  "condition": "dark",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "-\n\n414.8\n{2.0\n13.8\nWC\n467A\n16.G\n472\n4%\n4g,\n\n20.C\n\n@vV9 pod\nPH\n\nOQ AH OMS ww\nin = DB\n\nfo)\n\nSupervise learomg is the medlern Imgage of algortn\n\nmodel that sa}read know ouput & mpak bat; giving tf, input Le\nmachine ond aad potcl the output ard ketp goin unt) get\nie level od the expt:\n\n(a9), Begression oralysis 38 the process of machine learmncy thot\nare ‘ying 4o ~understandy learn ng, oma Aarng die relaskan,\n-shio of Aotbar\n\nWecan use outlier delection.\n\n@3). ota normalization is requiret kW bocasys 3 +s\nprocecs of preparors in odnich hele ommonize the Atfcatt>\nto understo dota into orm scale ,",
+  "processing_duration_ms": 4020,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4788288288288288,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:45:59.460783Z",
+  "language": "en"
+}

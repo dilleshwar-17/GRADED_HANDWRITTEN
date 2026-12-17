@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_13",
+  "original_image_id": "4a41fc30a0ac6aee",
+  "condition": "blurred",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "28)\n\nSecton 1+ Hultrple Choice Guathons:\n\n1/¢ aie\nHie sy. C\ni La 13). B\ns/.A 4ul. Cc\n6]. © 45/. D\n+. B 16). ¢\n9). £ 17/ A\n19/1, c.\n5).\n; 4.45.8\naie 2/- C\nSection 2 * ‘\n\nSupervise d Learning is a machine Jearning model that\nflat brain’ compuler s weil by peeding labeled dota Jer 7\nto Jo \\earning.\n\nLig} out any +wo ma jor appli cotion | dele ecTence ;\n+ Real Estate pce prediction?\n\nA Hedecoh sector: Heart digeas dete ction | analysis.\n\n0/",
+  "processing_duration_ms": 3479,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5350537634408602,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:43:32.348261Z",
+  "language": "en"
+}

@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_43",
+  "original_image_id": "d74efac0a8f2e3ac",
+  "condition": "dark",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Dola  Serence\n\n2.8",
+  "processing_duration_ms": 2118,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.696,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:52:05.049047Z",
+  "language": "en"
+}

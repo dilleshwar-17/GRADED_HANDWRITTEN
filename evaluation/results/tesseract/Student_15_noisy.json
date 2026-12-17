@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_15",
+  "original_image_id": "55813eee8ea9d944",
+  "condition": "noisy",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "-\n\nbo? eB\n2.9 UG\n3.6 13.8\nee\n5\n: b i. B\nS. IG. ©\n6. \\y. &\n7.2 ic\nae iD\n4.9 20.2.8\n0. &\n\noy Supervised Genne ee ee i prediction loase on alle oad\nof the ‘put Ueokuxe) and Ye cubpedt ( teagek)\n\nBSD maryer applicakion s Ake acion ce\n\n= Lage ye coniztion\n\n- newal heer ate POEMS,",
+  "processing_duration_ms": 3325,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.41059701492537315,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:44:08.828308Z",
+  "language": "en"
+}

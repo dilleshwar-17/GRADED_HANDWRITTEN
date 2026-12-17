@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_34",
+  "original_image_id": "b69692b6c04552b0",
+  "condition": "dark",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Qcn\n\nSE Pe Ds Wwe\nv\n=)\n\nfaye (2) of 5.",
+  "processing_duration_ms": 2160,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4930769230769231,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:49:22.499310Z",
+  "language": "en"
+}

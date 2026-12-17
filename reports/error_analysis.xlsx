@@ -1,0 +1,33 @@
+openpyxl example file - Error Analysis
+This file documents error analysis for the 5 pilot students.
+
+Error Types:
+- Transcription errors: OCR misreads of handwritten text
+- Grading errors: Automated marks differing from teacher marks
+- Special value handling: NC (No mark), - (not corrected), TRUE (correct)
+- Missing data: Unreadable questions, missing student responses
+
+Pilot Student Error Summary (5 students):
+- Student_1: [to be populated from actual processing]
+- Student_2: [to be populated]
+- Student_3: [to be populated]
+- Student_3: [to be populated]
+- Student_5: [to be populated]
+
+MCQ Error Analysis:
+- False acceptance: Student marked correct when answer key says wrong
+- False rejection: Student marked wrong when answer key says correct
+- Correctness: Student answer matches answer key exactly
+
+Short Answer Error Analysis:
+- Fully correct: Student response matches expected answer key points
+- Partially correct: Student response has some correct elements
+- Incorrect: Student response does not match expected answer
+- Unreadable: OCR could not detect transcription
+
+Error Metrics to populate:
+- Total transcription errors across all students and questions
+- Transcription error rate (per question, per student)
+- Grading error count (differences between automated and teacher marks)
+- Special value handling count (NC, -, TRUE)
+- Unreadable question count

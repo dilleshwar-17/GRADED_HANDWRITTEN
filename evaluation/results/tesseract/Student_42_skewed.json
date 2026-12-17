@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_42",
+  "original_image_id": "d5177784dd230d42",
+  "condition": "skewed",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "———— rll\n\n|\n\n, a f marks\nyetion Carries\n| Each 4\n\n9\nwer\n\\3-A\n\n-b\nis A\n\np.>\n\nad",
+  "processing_duration_ms": 2583,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.49869565217391304,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:51:53.228588Z",
+  "language": "en"
+}

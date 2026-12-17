@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_31",
+  "original_image_id": "a6fac7648dd8d4e8",
+  "condition": "dark",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "&\n\naw 4+ DF WH £ &\n\nS\n\nS\n\n=n (.)\n\nCo S| a SO fS Ree a\npay\n\nGe OL Ss eG)\n\nAnswer\nFinswoer\n\n19. B\n\nA0°C",
+  "processing_duration_ms": 2355,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.45545454545454545,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:48:31.880189Z",
+  "language": "en"
+}

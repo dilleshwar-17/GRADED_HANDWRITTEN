@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_49",
+  "original_image_id": "ec3831ed8b3cbce5",
+  "condition": "noisy",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Co Se\nRS) Res\n\nJU.\n\nne\nSs\n\nS\n2\n\nios SN YW 5S St\nMears Beau, Raa Sacre. iia Meare Sra cto |\n\na\n—Q\n\nL/s",
+  "processing_duration_ms": 2782,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.3241379310344828,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:53:56.125199Z",
+  "language": "en"
+}

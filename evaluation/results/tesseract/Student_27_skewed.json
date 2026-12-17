@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_27",
+  "original_image_id": "941f0abf70624cb3",
+  "condition": "skewed",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "fof,\n\nfbf.\n1S]\n16]\n14),\n\n44].\n\n43/.\n\nSolution\n\nOD. Nl of the mentioned\n\nC. Zevo\n\nAe Hamming Distance\n\n- € - Bolh ATB\n\n, O—binenr—regression M : Deeision Free\n\nA-Vete B > Baggy\nhK-ere B® : one\n\nB -Pre chat} @ * Seater etot\n\n. P-Laves O ; point\n\n» Mean\n\n-a veal Number\n\n. Feature Selection\n\n. frame Series\n\nB\nB\nGC\nB. Regression\n(\nB. Logeistic regression\nC. pararneler of the ml algorithm Lmade| variable)\n\\. True\nae",
+  "processing_duration_ms": 3305,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.463855421686747,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:47:31.093349Z",
+  "language": "en"
+}

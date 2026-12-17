@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_31",
+  "original_image_id": "a6fac7648dd8d4e8",
+  "condition": "noisy",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "=\n\nSe eS bf = tf fs\n\n=\n\nce)\n\n0 (\n\nO 2 fF SS © BS 2 5 Oo\naes\n\nGO & 6)\n\nAnswer\nFNswoer\n\nNe\n19. B\n\nA0°C",
+  "processing_duration_ms": 2715,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.48085714285714287,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:48:39.291356Z",
+  "language": "en"
+}

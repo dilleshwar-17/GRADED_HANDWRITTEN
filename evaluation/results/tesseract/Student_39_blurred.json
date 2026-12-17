@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_39",
+  "original_image_id": "cd5ec359b2254fe4",
+  "condition": "blurred",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "<\ngov eveveG@0etV FO\n\nAVS es oa es\n. src en zsutrtc Hr Q\n\neaeastboerw an SSTPPre",
+  "processing_duration_ms": 2773,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.1927777777777778,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:51:06.543022Z",
+  "language": "en"
+}

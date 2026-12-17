@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_9",
+  "original_image_id": "3bea8ea127a6184f",
+  "condition": "original",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "22,\n\n23\n\n26)\n\n23,\n\nSupervised Learing 3S machine ber Leaving Yat nee tea take Labie\nAsta. Mey awe fake \\raitakte -omemsers as We Input and Yeturn as we\n\nfarhes |\n\nOn modet mi, we got 89% accuvacy go- JVAWWinY Aartase+ but\nwran basting hata MH provice aonly ZO so TS men HAS Mode\n\nTS Accuracy for praminy om dt fa © fosting darasef Ts nay Nave hat Vale\n\nor any outker data,\n\n4\nRegression Analysis ts we Woy to anrysr Me Predict Outcome Of\n\nyesuse gtlar we made Repression, &\n\nWO Mayor aPpPlication of Ada Setence\n-— Fase recongition\n=~ Lavqguome Le ONnQi tion\n\nSHTUCHOUYEA data tS Ye chodar at have We-StvUctur OF wer\n\nFormate. on the oyher Nand pre Semi- Structured TS We data Hood\n\n. . er Format s+ on dota,\nfor wet~Savuct yer a's sy Nave oy ormate @yt\n\nnother +o Find ouglior tn data: we Neve Servet melross but ohe\n\naPPveche }O Fina oudliew ts +o use evoss ~ Validation ,\n\nPata Pre-Prvo cessing 2 ts ME Proces +o Validate data +o MaKe sure Hat\n\ndora Bedore Processing ts Clean, oranGze, does* Nave nut Value amd\n\nWelt Parmate rome fo trame inte Model.\n\nA/2",
+  "processing_duration_ms": 4727,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.54615,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:42:11.437629Z",
+  "language": "en"
+}

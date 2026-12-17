@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_9",
+  "original_image_id": "3bea8ea127a6184f",
+  "condition": "combined",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "2 Supervised Learing iS machine ber Learing Mat nee to take Labie\n\ndota. they ore jake Vaviakte mame a9 me INPus and Yeburm as re\n\nfarqes |\n\n224) on model M1, we got 39% accuvacy fo> sroinmingy dakvet but\n\nwrth festing Qatd TH Provice aonly Ore so Ade HS mean AMS Moder\n“B: Acturacy for pyoiMiny om A gov fe3sting dotasel TS noy Nave hu Vol\nof any ouiker data,\n\n+-co °\n23] Regression Analysds is Me Woy FO ANLYST jue Predict Outcome OF\n\nyesuse otter we mache Repression, &\n\n25] +WO Masor afPiication of data Sctence\n— Fose recondition\n\n= Larquohe Le ONnZition\n\n2 Structured data is ye date Hut have Wed-Stvuctur OF wer\n\nFormate on the ojher Nand yhe Semi-structured {5 He data treat\n\nd+ on data.\nNor WEl-Siruct yet 1S SHU ove omer Formate ext\n\n2t| inother to Find ouster im dala: we Nove Servevat methods but ohe\n\naPProche $0 Fina oudilion ts +o use cross - Validation ,\n\nData Pre-pro cessing. : ty Me Procex +o Votidare data +o Make Sure May\n\ndato Bedore Processing clean, orangze, doest Nave nu Vow ond\n\nweit fermase Womer to +rame inte Moser,\n\n4/2",
+  "processing_duration_ms": 5399,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5504081632653061,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:42:37.491340Z",
+  "language": "en"
+}

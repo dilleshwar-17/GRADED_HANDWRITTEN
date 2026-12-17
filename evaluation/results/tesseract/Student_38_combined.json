@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_38",
+  "original_image_id": "ccde2fdeec4170ce",
+  "condition": "combined",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "ose PNM RW\nn wen Aw OF\n\ns\noe yu - 9\n\n4.\n\nSy\nCo fp\n\n{>. Twe\n1g. A\n19.8\n20-C\n24. Supervised learning is the prowess or a Way of a machine learning algerithm to learn trom\nabeled ingnt- or labeled data.\n\nUF To find ou} Phe outlier in dala we can used Ye fillowing: Visualaahen method Statistical\nmethod and machine learhing methos-\n\n34, k in k-means algoathm is the number of parkihons Vhot you ingut. Ex: k=} meaning\n3 portitions-\n\nIq. Preaicting clients risk of death in instronce company, studying crowd contre.",
+  "processing_duration_ms": 3787,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.6405940594059406,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:50:55.612437Z",
+  "language": "en"
+}

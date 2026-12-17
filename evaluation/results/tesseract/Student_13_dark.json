@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_13",
+  "original_image_id": "4a41fc30a0ac6aee",
+  "condition": "dark",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Sechon 4° Roullvple Chotce Guehons:\n\nat ag]. B\nah:\n: / 13). B\nS|. A dul. Cc\n6]. © 15/ D\nWh 6 nope\n9]. C IA\n19! ¢.\n5\nJA .\nne Ld/- Cs\n\nSection 2 *\nee\nne learning model thar\n\nlabeled dota der i\n\nSupervise d Learrinng Ts a macht\nYaad train’ computers wil by Peedi\nto Jo \\earning,\n\nList out any two ma jor applicotion $ ot doe serene :\n+ Real Estate Pre prediction\n4 Hedecod ceclor: Heart dig ease dete ction | analysis.\n\n0/",
+  "processing_duration_ms": 3158,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5271739130434783,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:43:25.158013Z",
+  "language": "en"
+}

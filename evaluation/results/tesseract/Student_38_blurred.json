@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_38",
+  "original_image_id": "ccde2fdeec4170ce",
+  "condition": "blurred",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "0.\n\"4.0\n12.8\n3.9\n4.c\n15.8\n16. d\n{>. Twe\n1g. A\n\n19.8\n20-C\n\n24. Supervised learning is the prety or a wey of a machine learning alge rithm to fern from\nlabeled input or labeled data.\n\nU}- To find cu} re outlier in dala we can used Me fillowing: Visualizahen method, Statishical\nmethod and machine learning methed-\n\n34, k in k-means qlgonthn is the hember of partihens Yhat yeu ingnt. Ex: k=} meaning\n3 partons.\n\n25. Predicting clients risk of death im inseronce company, studying crowd contrel .",
+  "processing_duration_ms": 3290,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.6542391304347827,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:50:48.148014Z",
+  "language": "en"
+}

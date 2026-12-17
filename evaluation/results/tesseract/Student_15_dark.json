@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_15",
+  "original_image_id": "55813eee8ea9d944",
+  "condition": "dark",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "—\n\n1.9 WB\n2. fi 12.¢\n3.9 13.8\nLe luc\n5.8\nb bend\nS. re\n7. P icc\n$.U Kn)\n4.0 20. B\n10.\n\nAll. Supervised Lessing 15 a wedel toy prediction base on lao ed cle\nof the ‘npuk (feature) ond Ye culpedt ( teagek)\n\nRBS. 2 maton applicakion s Ake acionce\n\n= Lage xecom2tion\n\n- neural heaps processing,",
+  "processing_duration_ms": 2897,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.46390625,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:43:59.465798Z",
+  "language": "en"
+}

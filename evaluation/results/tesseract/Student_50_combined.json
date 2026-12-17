@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_50",
+  "original_image_id": "ee0f38450ffd5e97",
+  "condition": "combined",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "i\n\nNn\n\nt\n\n‘\n\nS\n\nAd\n\nbr.\ni,\nTh.\ni\nes\nfeu\n1g.\nG_\n20\n\ncis\n\n2 te\n\nA\n¢\nB\n&\n&\nA\nas\na\ncS\n18\nB\nce\niA\nce\nA\nc\n8\nCe\nb\ns t f Ih ( lgorith\noe * x OT Mach earning algorimnr\na Saeee sane are ee te he order Ho :\nidentty ‘raahon slip. Detween rvde pendant variables amd\nt : v e%.\ncoe Renee a acuvate , TL think that the\n| data Hhak ts used to tram the wo hel ts Wwireng ov\ni =m balanced.\n| Challanges of wachive learning -\n|. Data colledtions: dala can le TMipave or Forge wrongl\nand we have to clean wissin Volvos awl ooh ies\n Prekrng algorthh va: choose nq Algor s Hr final Bock £; +\nYour ase can be havd, @",
+  "processing_duration_ms": 4368,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.47006944444444443,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:54:25.215435Z",
+  "language": "en"
+}

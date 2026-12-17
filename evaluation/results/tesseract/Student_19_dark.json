@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_19",
+  "original_image_id": "5c673b9847d2427a",
+  "condition": "dark",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Answer oll Quation\n\n44,8\n4Q.\n|3-\nIu.\nis.\nons\n\\?.\nIG.\ngs.\n20.\n\nwe PMH HN Fw KH\n5 perce => rp P\nero rere PF ©\n\n=\n\nAnswer oll Question\nQI. Goperussed Learnma 15 Yho Machine Laearning, aaorithn\nTr whida datasel 15 |alpe for He model co Hal 1b hoe\nhon the baxach le predic .\n29. Moded Mh seem 0 be overt rtted Yhals bhe reason\nYaak is co wall IN predict the data on the damm sot\nHowever it’ so poorly prea ret what Mey boven? train\nwhteh cS not aod Coy veal Hrme pred reFron,\n| 2D. Rearasion analysrs rs phe process of clreo Sina\nand Ped ocrng, Pre Feature rt the dataset so Mra} rt\nCan iMerease phe accuracy of Ye ML Model, i]s",
+  "processing_duration_ms": 3822,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5430075187969925,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:45:06.173559Z",
+  "language": "en"
+}

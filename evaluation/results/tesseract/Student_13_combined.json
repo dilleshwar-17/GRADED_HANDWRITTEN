@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_13",
+  "original_image_id": "4a41fc30a0ac6aee",
+  "condition": "combined",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Section 2° Muthiple Choice Guehons:\n\nee “us\n2). gd 4a)\n2).\noe wie\nsy A iu. €\nél. C ae\n+, B ith\neg 1% A\n191 é\n4 r\nie oe\nlo/, a).\n\nSection 2 '.\npcaciiis\nne learning model thot\n\nLabeled dala dor i\n\nSupervised Learning is 0 machr\nat train: compuier s perl by Peedi\nto Jo \\earning,\n\nList out any two ma jor application $ of dole ccvece :\n+ Real Estate Price prediction\n4 tedecol caciay > Heart ieee dete ction | analysis.\n\n0/",
+  "processing_duration_ms": 3932,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5353846153846153,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:43:40.004656Z",
+  "language": "en"
+}

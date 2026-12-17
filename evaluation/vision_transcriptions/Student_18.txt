@@ -1,0 +1,27 @@
+=== page_0001.png ===
+Q21: B  
+Q12: C  
+Q13: B  
+Q14: C  
+Q15: C  
+Q26: C  
+Q17: A  
+Q18: D
+
+=== page_0002.png ===
+Q21: Supervised learning is a process providing the input data as well as the correct output data to the training data set in machine learning model.  
+Q23: Regression analysis is a machine learning technique used to predict the desired value in the dataset.  
+Q24: Two challenges of machine learning: - Hard to collecting the dataset and use the data to do the processing and make the data cleansing - Challenges to manage the dataset in machine learning process. - Can't give the 100% correct output and have a problem to analyze the output.  
+Q25: List out any two major applications of data science - Healthcare application: help to analyze the health care system. - Finance application: help in the finance system.  
+Q26: Distinguish between the terms: structure data and semi-structure data: Semi-structure data + Structure data: data with a high degree of organization and easy to understand + Semi-structure data: data with some degrees of organizational.
+
+=== page_0003.png ===
+Q31: K in K-means algorithms mean the number of clusters. If K=2, it means we have 2 clusters; if K=3, it means it has 3 clusters, and so on.  
+Q29: Data normalization is required in K-NN because the data normalization needs K-NN algorithm to do the process in data normalization and it helps data normalization to make the data easy to do the process.  
+Q28: Data pre-processing is a process we are collecting the data, prepare data in the dataset, prepare the dataset for the data training in Machine Learning algorithms.  
+Q32: - Nearest Neighbor - Naive Bayes - KNN - Linear regression - Support Vector Machine (SVM) - Neural Networks - K-mean Clustering - Association Rules - Q-Learning - Temporal Difference (TD).
+
+=== page_0004.png ===
+Q22: A model M1 give 99% of accuracy for training dataset and give 30% of accuracy for testing dataset. when the training data set the machine apply the machine learning algorithms and it make the accuracy of training data set is 99%. when doing the data testing there is not yet applied the machine learning algorithm that why the testing data have only 80% of accuracy.  
+Q27: to find Outlier in the data we need to do the process using outlier Technique in Machine learning algorithm: - Detection: Detect the data in the data set. - Imputation: find the Outlier data in data set.  
+Q30: The continuous attributes are discretized is because the value of the data in the data set are in the quantitative data and it can compress in a number and all the data are can compress in the number.

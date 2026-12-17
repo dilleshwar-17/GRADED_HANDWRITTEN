@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_44",
+  "original_image_id": "d92dfd9886e1363f",
+  "condition": "noisy",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "loa\n5 BR\nos\n\noD\n\n6.8\ng 8\n\nbe\n\nSc\nes\nNB\nwe\np. D\nKc\n| 5. 9\nco:\nFA\n| 8.\nMB\n|. re\n\nDy Dahlier detector oy He process of ceprvetcey old Heder, ty otdey to\n\nwunnvnr Mo areuvacw of wall and doe vers\n\nhe\n\nthinolperans\n\ncealo a0 dak.\n\n0)",
+  "processing_duration_ms": 3143,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.45166666666666666,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:52:30.903260Z",
+  "language": "en"
+}

@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_6",
+  "original_image_id": "2b0fe776e380a75e",
+  "condition": "blurred",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "|\nexe, CBs AA.\n|\n\nD 46. C\nFge hii me ie\nen gC s.% 3. B\nhe rN 3.” Lae ae\ns.¢ 40.8 45. 0 aac\n\nG.\nTL. Answer Abe qwestions :\n\n24. Supervised learning Tse a ty pe ef machine Nabe ig\nalgorithm that Takes one or more Input variables\nto predich the outcome. Th ts trained on labeled data.\nThe common supervised \\earning metheds are Wear ert Neigh\nNeighbor , Naive Bayes , Decisfon “Wee, Linear regression...\nLY. Dera - preprocessing is the Firet and most i sania\nstep m Machine \\earning . The quality of the erckcome\nTS goed depends on the dato pre processing . Date p\nData - proprocessing is amethod which the data lia\nase to check Coy relationship and\nFemoving my deny trimming null val\n\nThen, sam ple ant yeduce deta\n\nstructure af \\he date,\nues, changing data Tee,\ndimension , trans form deta\n\nCena lhega she high \\evel , adding and enhancing the data\n\nand Linally split data imte & Lor training and testing.",
+  "processing_duration_ms": 5014,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.6268,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:41:30.358141Z",
+  "language": "en"
+}

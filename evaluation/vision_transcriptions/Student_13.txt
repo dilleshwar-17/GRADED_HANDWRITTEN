@@ -1,0 +1,26 @@
+=== page_0001.png ===
+Q21: Supervised learning is a machine learning model that that train computers with by feeding labeled data for it to do learning.  
+Q25: List out any two major applications of data science: + Real Estate price prediction + Medical sector: Heart disease detection/analysis.
+
+=== page_0002.png ===
+Q31: K in K means algorithm represent number of clusters.  
+Q34: Picture 1: classifier 1: the model classifies well by splitting the two class with enough length between each class. Classifier 2: the model SUM model classifies the data poorly where it has several datapoints in between the parallel lines (classifier lines). Classifier 3: the SVM model classifies the data into two classes but the distance between the parallel lines are still small.  
+Q28: Data pre processing is the process to prepare data before it gets into the analysis or modeling phase which could mean the data is biased and leads to rubbish model. Data preprocessing includes: Data profiling, cleansing, transformation, reduction, extraction and normalization.
+
+=== page_0003.png ===
+Q22: Model M1 has 99% accuracy for training dataset and 30% accuracy for testing dataset. To comment: Model M1 still needs to do more optimization by changing some dependant parameter.
+
+Q23: Regression analysis is a technique to identify the relationship between features and to output the continuous value prediction.
+
+Q26: Structured data are data with proper that comes with proper rows & column (table format), e.g., database data; excel format; .csv. Semi-structured data is data type that structure in various format such as XML, JSON, HTML...
+
+Q27: We can find out an outlier in the data by: + visualization + calculating distances from the between data points + sorting technique.
+
+Q29: Data normalization is required in K-NN because K-NN algorithm is a classification algorithm that need to group categorized data when data is large it leads to K-NN to provide inaccurate class and it consume more time to compute the distances.
+
+=== page_0004.png ===
+Q24: Elucidate any two challenges of Machine Learning! + Data pre-processing: data must be clean and properly segregate the content. If the data model is fed with rubbish data, it will also produce rubbish. + Features selection: identifying the relationships between independent and dependent variables that would optimally affect the performance of the model. 
+
+Q31: Gradient descent is an algorithm to machine learning classification technique which is to find relationship between parent-child data, predicted data.
+
+Q32: Hyperparameters of machine learning algorithm: + Accuracy + Confusion matrix + Evaluation + Time complexity

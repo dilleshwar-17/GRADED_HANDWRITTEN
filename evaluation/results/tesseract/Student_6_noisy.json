@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_6",
+  "original_image_id": "2b0fe776e380a75e",
+  "condition": "noisy",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "G\nale\n\nMCQ\n\n9 en i 46. ¢\n- 26 es At\ndD a © AS % Ue,\nne a ie 13, #8\n¢ 10. ® Nt 20.C\n\n. Answer the questions -\n\nQA. Supervised learning Ts ty pe of machine lear ning\n\nalgorithn Hihat, Naldes Gne oy wince Input variables\n\nho predich Aha outcome. Tk 1s trained om labeled data.\nThe common supervised \\earning merheds are Nearest Neigh\nNeighbor 1 Naive Bayes , Deciston ‘Wee, Linear reqression,.,\n\nRe Te Bering 8 ie Oe eed most es\n\nstep wm Machine \\earning . The quality of the cuutoome\nTS goed depends on the date preprocessing . Babep\nPata - preprocessing Ts amethod which the data scientid\nuse to check Loy relationship and structure af he date,\nFemoving my da trimming null values, changing data tee,\n\nThen, sam ple and yeduce data dimension | transform data\n\nasso Many high \\evel | add\n\n; ng and enhancin the data\nand Finally split data inte We fence Parag, S testing",
+  "processing_duration_ms": 4933,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5828571428571429,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:41:35.294992Z",
+  "language": "en"
+}

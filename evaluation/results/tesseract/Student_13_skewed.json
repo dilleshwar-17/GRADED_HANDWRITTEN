@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_13",
+  "original_image_id": "4a41fc30a0ac6aee",
+  "condition": "skewed",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Sect on init Moulizple Chorce Quehons:\nSecror ’\n\na4]. 6\n\n| 4}. © gut. €\n| #/. B 14) A\n| 3]. A 141, B\n\nsection 2 ice adel Ynot\n|, a noerme [earning\n\n| ed ) Learning is O \\ beled dala dor {\n21), Superuis® ¢ 3 4 ccdihy cbele\n\nry\n1 Ker s dwenT*'\n| Hed bron compute\n\n| lo Jo \\earnt 4 -\n\na Lio ma yor t\n25) Ligt out any | predichio?\n\nTENCE +\nlecodion > of dole scr\"\n\n|» Real Estate cere Jete ction (analysis.\n\\ Heart area ae\n» Wedtcar sector\n\n0/0\n\n————————",
+  "processing_duration_ms": 3702,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5121359223300971,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:43:28.864558Z",
+  "language": "en"
+}

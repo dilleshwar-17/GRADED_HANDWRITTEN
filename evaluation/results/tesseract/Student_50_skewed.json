@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_50",
+  "original_image_id": "ee0f38450ffd5e97",
+  "condition": "skewed",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "a ——\n2. c\n\nBre | B\n\nile\n\nc.| A\n\nTL A\n\nG_je\n\n10.18\n\nLlp\n\nAG.\n\n£7] A\n\nTh} C\n\nan Oe\na1\n\n13} ¢\n\n2U) Supervised teavning is atype of machine learning algorithm\n\n| that used labeld “latled ata te trarm ww ordev “Fo\n| aad ‘rela fiow slirp between iwele pendant Variables ang\n| predic dependant vavratles,\n\n22/E think wodel ML 7s wot actuate, L thin thal He\n| data Wak ts used to train ihe wodel x wrong ov\n=m balanced.\n\nLk) Challanges oD wadchive lear ning\n\n| » Data collections » data can bbe impure or forge wry |\n\n| and we have to Clean wiessip Values and 2\n\n| » Prekrng algoreth va » CAODEE na, Algor s Hon that be eet\n\nYour case can le havd, ®\n\nOe",
+  "processing_duration_ms": 4367,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5363043478260869,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:54:11.756351Z",
+  "language": "en"
+}

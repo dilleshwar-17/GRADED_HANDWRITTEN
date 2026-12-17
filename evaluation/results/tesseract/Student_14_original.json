@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_14",
+  "original_image_id": "51b1ebbca6d28e50",
+  "condition": "original",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "an @\n\nPep iP. S\n\nww\n\n(a\n\nnp P oO PP Tn DP F A\n\nwos",
+  "processing_duration_ms": 2053,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4689473684210526,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:43:42.062338Z",
+  "language": "en"
+}

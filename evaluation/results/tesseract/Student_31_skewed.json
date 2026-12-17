@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_31",
+  "original_image_id": "a6fac7648dd8d4e8",
+  "condition": "skewed",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "as 4 DH UW £ & fs\n\nes\nSs\n\nross)\n\npM\n\nA PF OK” FPSO\n>\n\nG-. AOv.eg aA &\n\nAnswer\ninser\n\n1%.\n9. B\nAOC",
+  "processing_duration_ms": 2387,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4987878787878788,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:48:34.270244Z",
+  "language": "en"
+}

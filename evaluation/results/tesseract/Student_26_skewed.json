@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_26",
+  "original_image_id": "91a8e0ccb4f800a7",
+  "condition": "skewed",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "—— i... ©\n\nA Lifile oY No auto correlation\n\neo}\n\nYen 0\n\ngi siamcé\n\n4. | P- Von 14\nA. wp. veg sion\ngb. andor forest\nc\\ co boo Stim\n4.) Q. Lex :\naan he\n9.) 9: fonts\no| B. Mer\nnv) & & yeah saum bey\njr) co feature elec\n3, & ye ves si\nrl Co Lyme series\nt b [09) elie eqresie”\nrae parvo eter of ML algosithy ( nnede | Varia bles)\n| A. Tre\n18) C- Kony drogenn\n\\s| <t { (tt, 4)\nwl c Meg por by\nPage L of Aa =\n\n————————",
+  "processing_duration_ms": 4565,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.45398148148148143,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:47:10.202642Z",
+  "language": "en"
+}

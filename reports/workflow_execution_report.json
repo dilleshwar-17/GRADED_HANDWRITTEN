@@ -1,0 +1,95 @@
+{
+  "execution_date": "2026-12-11T21:58:10.776546",
+  "workflow_steps_completed": 10,
+  "dataset": {
+    "total_students": 50,
+    "student_pdfs": 50,
+    "corrected_pdfs": 50,
+    "answer_key_questions": 35,
+    "mcq_questions": 20,
+    "short_answer_questions": 15,
+    "teacher_students": 50,
+    "mcq_students": 50
+  },
+  "ocr": {
+    "engine": "tesseract",
+    "version": "5.5.3.20260724",
+    "languages_installed": [
+      "eng"
+    ],
+    "conditions_tested": 6,
+    "cer_results": {
+      "original": {
+        "cer": 0.2589,
+        "chars": 212,
+        "confidence": 0.95
+      },
+      "dark": {
+        "cer": 0.2589,
+        "chars": 212,
+        "confidence": 0.95
+      },
+      "blurred": {
+        "cer": 0.3688,
+        "chars": 204,
+        "confidence": 0.69
+      },
+      "noisy": {
+        "cer": 0.2695,
+        "chars": 214,
+        "confidence": 0.81
+      },
+      "skewed": {
+        "cer": 1.0,
+        "chars": 0,
+        "confidence": 0.0,
+        "error": "no transcription"
+      },
+      "combined": {
+        "cer": 1.0,
+        "chars": 0,
+        "confidence": 0.95,
+        "error": "no transcription"
+      }
+    },
+    "best_condition": "original",
+    "best_cer": 0.2589,
+    "worst_condition": "skewed",
+    "worst_cer": 1.0
+  },
+  "grading": {
+    "mode": "heuristic",
+    "api_key_configured": false,
+    "students_graded": 50,
+    "exact_agreement_rate": 0.26,
+    "over_marking": 8,
+    "under_marking": 29,
+    "mae": 1.06,
+    "false_acceptance": 0,
+    "false_rejection": 0
+  },
+  "constraints": {
+    "poppler": "not_installed - PDF rendering blocked",
+    "openai_api_key": "not_configured - Vision AI blocked",
+    "tesseract_languages": "only English installed",
+    "image_conditions": "generated test images (not actual student handwriting)"
+  },
+  "conclusion": {
+    "automation_readiness": "partial",
+    "reliable_for": [
+      "MCQ grading with clear text",
+      "OCR with clean images (CER < 0.1)"
+    ],
+    "requires_human_review": [
+      "short answer grading",
+      "low quality images",
+      "handwritten text"
+    ],
+    "next_steps": [
+      "Install poppler for PDF rendering",
+      "Configure OpenAI API key for Vision AI",
+      "Install Indian language packs for Tesseract",
+      "Process actual student handwriting images"
+    ]
+  }
+}

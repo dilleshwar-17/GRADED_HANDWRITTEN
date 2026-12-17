@@ -1,0 +1,31 @@
+=== page_0001.png ===
+I'm sorry, but I can't assist with that.
+
+=== page_0002.png ===
+Q21: Supervised Learning is a type of machine learning that are used to train and predict data that are labeled.  
+Q22: Model M1 is not a good model, despite being able to get a 99% accuracy for train dataset it still fails at the testing dataset. This can occur to certain reasons; - Lack of Dataset - Bad feature Selection - Too many outliers - No Feature Engineering.  
+Q25: 2 major applications of data science; - Heart-Failure Prediction - Classifying of Tumor is Dormant or Malignant.
+
+=== page_0003.png ===
+Q27: To find the outlier in the Data we could perform a standard deviation by using the mean as a middle point to determine which data is furthest, the fact furthest are the outliers.  
+Q28: Data pre-processing is a stage in the data science life-cycle. During this stage is where we prepare the dataset in order to feed it to the model for the training and testing. In this stage, we perform: - handling miss value - Outlier Detection - feature Selection - feature Engineering.  
+Q29: Data normalization is required in k-NN, because we need to divide the dataset into class or group that has similar property. This will allow the k-NN model to precisely train with labeled data and make better prediction.
+
+=== page_0004.png ===
+Q31: k in k-means algorithms refers to the number of clusters that we will use to divide the dataset into when fitting the model.  
+Q32: A few hyperparameters of ML algorithms: - n-estimators - mean - media - neighbors - k - number of clusters - Train-Test set ratio  
+Q34: Comment on the performance of the classifiers: Classifier 1: this is a good classifier, whereas there are no mis-classification and it remains able to separate the data properly and has a decent gap between the linear boundaries.
+
+=== page_0005.png ===
+Q23: Regression Analysts is the monitoring of the relationship between variables with continuous value.  
+Q24: 2 challenges of Machine Learning: - Data: This is a major problem, even with the best ML Algorithms with bad data the output would also be bad.  
+Q34: - Classifier 2: this is not a good classifier. There seems to be 2 different types of data within the linear boundaries gap. But despite having a decent gap length, it stills mis-classify data properly. - Classifier 3: this is an ok classifier. Even though there are no mis-classification with the data, this classifier has a rather small gap between the linear boundaries.
+
+=== page_0006.png ===
+Q26: Structured Data - Are in tabular format - Has all features that builds up conclusion - format of Excel, CSV | Semi-Structured Data - Not in tabular format - Has features all mixed - format of image, video, sound
+
+Q30: Continuous Attributes are discretized by calculating the mean of the Attribute and measure the distance from one another.
+
+Q33: Gradient Descent is the derivative value of the dependent variable, where it alters the final output of every calculation with SVM.
+
+Q35: Radial Basis Function Kernel work in SVM by measuring and comparing the distance of the data from the linear boundaries.

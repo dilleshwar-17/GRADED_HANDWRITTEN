@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_50",
+  "original_image_id": "ee0f38450ffd5e97",
+  "condition": "noisy",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "\\~\n\n1\n\nA\nAe\n2\nbe\nSy p e\nCaliah\n21 A\nGace\nqa\nlo | 8\nA],\nye\nPND\nXh-| C\nye\nHee ie\noe\n18 1c\n\n&\n\n20_|\n\n2G Supervised learning is atype of machine learning algorithm\n; Ahat used laloetl “latoled data te dram iw order “fo\n\n| qeents? ee alias ide pendant Vaviables and\n| predick Aependant vaviaes. Loe\n\non ne a ML ae vot accurate, TE think that the\n| daka Hak 1s used fo train the wotel ts wrong ov\nae loalawnced -\n\n=\n\nUk Challanges of wmachive learning -\n» Data collecrious: dala can le tmipure or Forge forow\\\nand we have fo clean wissing values aw outlier\n2 Prckrng algors tn we : choost ng Algor s Hun that best Fit\nyour case can be havd . @",
+  "processing_duration_ms": 4764,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5038129496402878,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:54:20.843320Z",
+  "language": "en"
+}

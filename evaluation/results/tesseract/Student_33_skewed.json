@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_33",
+  "original_image_id": "b49444fb96457a21",
+  "condition": "skewed",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "gd\n@¢\ngn\n@ 8.\n©.\n@v\n\n2Q9GB ©\nov D\n\n@ @O@®2\n2p wp QPnFrP\n\n99, WY Aaja. pormolaZOAtOr\ncouse W\\ K- WW VAX conn nor\n\n» Be\n\ngh. ELS\n3 challenges\n\nTAMNAPY, onveoyy\n\n2. Ante challenge of Wachryave Leos ANG:\norate, 2 Some nae ot fhe agereittrn onte Awd\n\na the\n\nSomiler-\n\ndore any\n\nAnswer\n\npalsZ toy rset Lake Keo mean.\n\nyuso Chol\\enges of Raarnee LARS)!\n\nof Machine Leonor as Vyondk ko used gylten code ord.\n\n8S Axkhcoult to candorsarh\n\n———",
+  "processing_duration_ms": 3551,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4667021276595744,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:49:07.596166Z",
+  "language": "en"
+}

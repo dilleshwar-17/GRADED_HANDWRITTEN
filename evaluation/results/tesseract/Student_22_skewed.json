@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_22",
+  "original_image_id": "68622bdd43848e17",
+  "condition": "skewed",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "aie (2.0\n2.0 43.8\n3.6 14,C\nae 45.0\naoa 46.6\ncB 47.8\n4.A 49\n@.R 49,\na 20.C\n10.8\n\nTv.\n\naloorthn\nQy Sager vi5® learning 1S the modere Ingnoe oF ge 1\n\n: wind to in se to\nadreads, know caput & wpa bat, a\" ° |\nvod predict the output and keep 307\") unt get\n\nigh level pt Bre exerd”\n\n\\a9), Begression oralysis us pe oF eke ie\na A eveeshon\n\n-shyo oF Aodoa~\n\n(2) \\Wecan Use oat lier election.\n\n23). Gora nornadization is requires? L-NN hecasus 75\n\nparok® W) gdniclh hej © wn2e the A Lait\nvn be wormat SCaAC -\n\ncr\n\nerocces od pre\n\nto underst™ dort oO\n\n————",
+  "processing_duration_ms": 4278,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.48450819672131146,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:46:03.742419Z",
+  "language": "en"
+}

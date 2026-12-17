@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_44",
+  "original_image_id": "d92dfd9886e1363f",
+  "condition": "original",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "acr\n\n|i\n\nlaf\n\n4 oP\nI 8\nSP\n\n6.8\na- 8\n\nBas\n\nSc\noc\nWig\nae\nB.D\nKc\n| 15. 8\nHW. C\nPe\n“4c\nMB\nJo. re\n\n2D. DWalliey detector 5 Me Process oP Sepaversny- odd West, tn. o¥dey to\n\nwunnvanr Bo aceuvacw of wall and doeveres Ha simotmerans Ceallo 0 lak. 0)",
+  "processing_duration_ms": 2883,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.42636363636363633,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:52:20.423850Z",
+  "language": "en"
+}

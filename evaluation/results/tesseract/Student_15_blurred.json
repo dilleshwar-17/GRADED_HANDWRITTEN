@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_15",
+  "original_image_id": "55813eee8ea9d944",
+  "condition": "blurred",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "—\n\n1.9 WB\n2A 12.¢\n3. B ‘3.6\n1h.\n_ 18.8\n. L6G\n¢.® \\¥.B\n7.0 1g. C\ng.C 9° %\n4.9 20) 2nd\n10. ®\nVv.\n\n21. Super vised \\eoxwing: is a vodah Los prediction loase ow lable willy\nPt the ‘put (feature) and. Ye cutput ( texget)\nBS. DQ wnadyen applicakion s date acionce\n\n= ‘Lmage xecom2tion\n\n- neural ompeuraty Processing,\n\na= za",
+  "processing_duration_ms": 2814,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.47507246376811596,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:44:05.498134Z",
+  "language": "en"
+}

@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_46",
+  "original_image_id": "e7416006be0b9be0",
+  "condition": "original",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Nasweey all gue Ayo\nD, All of the men jioned\nQB, Manin:\n\n2, All of Ine men tioned .\n\nR. yegressias\n\nA, Dec so Avec\n\nfy, \\poi -\nB-, one\nA, ther Chora *\n\nC, Hyper planes:\nG, Mean .\nB ayeal number -\n\nC, Fealuve Selectwr\n\nNode. . M- @",
+  "processing_duration_ms": 2524,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5229090909090909,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:52:53.660726Z",
+  "language": "en"
+}

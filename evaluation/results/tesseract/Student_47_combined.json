@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_47",
+  "original_image_id": "e83bb57e515efe89",
+  "condition": "combined",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "MCA\n\nx\nBee: «\nBg\n\nOw BOS OC roe 8g F =F tC ee or Sa 8\n\nShek tok requeed bolt, capt oul oukped do\n\n1: | Saad \\eoxni 5 on alepriflny ee\n\n| from the rode) . Toc Irhe a keocler , the teocher give qu\neS Ya weok} short to learn Ye pollen ond precicl or give He out pul,",
+  "processing_duration_ms": 3278,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.45203125,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:53:26.887956Z",
+  "language": "en"
+}

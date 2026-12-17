@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_5",
+  "original_image_id": "26f6187c52dba516",
+  "condition": "original",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "(as\nfang\n\n2 canaIVa GQ ma 4°\naR\n\nC2 a ES a Ko\nee a a ee\n\ni)",
+  "processing_duration_ms": 2319,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.3985714285714285,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:40:58.297342Z",
+  "language": "en"
+}

@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_50",
+  "original_image_id": "ee0f38450ffd5e97",
+  "condition": "dark",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Jae Er\n4 |e\n38\nLL. |<\nSede\nCAN\n|\n, ae al\nGate\nOn\nup\nbale\nL7_| A\nhe |S\n5) A\nHes ||\n+18\n18} C\n204 ¢\nLL} Superursed learning is a type of machine learning algoritien\neee cece) US SED eel aleaet ae ance ti) = wr) order “to\n| qhentsf ae ely peak swe pendant vaviables amd\ntee ali AL ange accurate, Lb think thet the\n| data Hhak 1s used to train the wo hel ts wrong ov\n| <n balanced.\n2%} Challanges of wmadawe learning -\n» Data collections: data can le imipure or Forge |\nand we have to clean wissing Values awd oabtrey\n2 Preking algors tn w = choosing Algor s Haun that best Frt\nyour case can be hard . a",
+  "processing_duration_ms": 4175,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4417910447761194,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:54:07.385042Z",
+  "language": "en"
+}

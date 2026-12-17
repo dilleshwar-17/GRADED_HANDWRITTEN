@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_46",
+  "original_image_id": "e7416006be0b9be0",
+  "condition": "dark",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "Naseer all ENS) Ayo\nDd, All of the men jioned\nSe) iva\n\n3, All of thy men tioned .\n\n. yegrvessias\n\nAh, Dec so Avec\n\nfy, \\por -\nB., one\nA, thor chor *\n\nc, Hy pex planes:\nG, Mean\nB ayeal numbey -\n\nC, Fealure Selectwr\n\nNae . = @",
+  "processing_duration_ms": 2685,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5305454545454545,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:52:56.351037Z",
+  "language": "en"
+}

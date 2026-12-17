@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_45",
+  "original_image_id": "e3dfee5b42ba3b96",
+  "condition": "dark",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "peye 1\n\ndoyect: Dal, cence.\n\nee ee a a, ee a)\n\nSPSSSS&S6SHHHHH HS OO",
+  "processing_duration_ms": 2368,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.378125,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:52:40.130353Z",
+  "language": "en"
+}

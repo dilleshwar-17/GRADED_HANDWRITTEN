@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_26",
+  "original_image_id": "91a8e0ccb4f800a7",
+  "condition": "combined",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "a!\n; ov No autocorrelation\n3.| fh. Voorn 1 14 Qi Stance\na.| b. veqy sion\ng| 6. fandom forest\n6] c bow $ 111g\n7) A. Leva\nee Tw?\n3) 9. tants\njo} &. Mew\nio hee veo rium bey\njr] ¢- feature celectim\nWi Bs ven\nfal GC: {ime series\nisl ue ogists ¢ ¥e4 Espo\ntc, e. porvorm eter > foe algorithy Conedel Varia bles)\n| A. Tee\n18.) C- ony dogenal\nBR [C71t, 4M)\nAOb Gs roxvgi pow tS\n\nLage b of &",
+  "processing_duration_ms": 3605,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.46164835164835166,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:47:21.041146Z",
+  "language": "en"
+}

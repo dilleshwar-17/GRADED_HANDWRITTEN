@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_24",
+  "original_image_id": "76d31a3c784797d5",
+  "condition": "combined",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "t\n\nRA £4 om\n\n- Supervised learae nrg rs a lype of machme learey thal use the\n\nlabeled data whith means that we han to prove all data even\n\nrow omd column and algo evepec ted ov! put - hen Nhe mathme axl\nctavt process all data sel swith spectfre abrorithen Vike Imear Aegressrm\now Ruy to fmd the pallor that con reach the He Crpected aha",
+  "processing_duration_ms": 3099,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.572112676056338,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:46:46.683903Z",
+  "language": "en"
+}

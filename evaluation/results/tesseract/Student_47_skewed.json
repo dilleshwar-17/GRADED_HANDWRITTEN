@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_47",
+  "original_image_id": "e83bb57e515efe89",
+  "condition": "skewed",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "4. | ®Pr\n|\n>| 9d\ney) e\nRel\n¢ |)\n+|/ 8\n4 lees\nq4|D\nwo |B\nNN | &\nir} ¢\n| 6\nay | ©\nis |B\nMG &\n1418\n| DE\n1a |\nao |e\n\nBA Sppervned lenny & On alepritley hak Hook requed bot, capet me aukpe Jo\n\nYD acts Whe o feocker +\n\nFor Ys sacl short ba learn We polenn oud predic} ov give We output.\n\nfle. teacher ge open rs ond Hen tHe ovsner\n\nheen \\e vod}\n\n————————",
+  "processing_duration_ms": 3376,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.4293333333333333,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:53:17.204507Z",
+  "language": "en"
+}

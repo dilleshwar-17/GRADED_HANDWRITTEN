@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_3",
+  "original_image_id": "10e9607b612fbcc4",
+  "condition": "original",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "YW Suponisec| leaming is a méhod of machine lemmin algori then that provide\n| dependence mput 2s well aS Comet the mdepenclence output — for _preclicly\nthe result wy a dase. it am iz to tind Ye amepping fiction to\nmap the depenclence. variable (x) wih independence variable (y) .\n\n23 | Data preprocessing is the process to make raw data te become\n\na dataset thd cm umelerstomel by machine ,\n\nK & komans algmi thy is the mnnber of  preclefincel — cluster Yhed\n\n|\n|\n|\n|\n|\n\nneecl to be we the proceess .\n\n15 Application of data science\n\n| - Tonsportation\n\n~ Fiyancial\n\n| 7 Health\n\n| Bemkin gy .\nLu Challenge of machine leorming\n\n| Most of the data are Yaw SO itis clit! el take time tov\n\n| machine to lear Select cllgorMomy\n\n- it is very complex te Sludy the large comoun? of data cmd have! fo\n6 - shueluved dala is the chita that is predefivecl im dataset thal\ncan be understamct by machine.\n- Semi -stucuved data ic the Combinallon ot shuctned «data avd\n| upshuctred deta which is weecl to co the dala preptocessing proces\n| to be able for machine to unclostenel i.\n| Fone! or the outlier in the data by compme all te\n\n14) Wwe can\ndala. and the outlie is the abnoymal data\ndata ip the  datased\n\ncompoe Yo te vote,\n\nv/s",
+  "processing_duration_ms": 5167,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5848945147679325,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:40:00.478575Z",
+  "language": "en"
+}

@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_12",
+  "original_image_id": "4574939df98a51fa",
+  "condition": "original",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "4.9\n2. A\n3.9\n4c\n\n5.8\n6.9\n\n+A\n8A\ng.c\nso. B\nuu. ®\nAw. C\n43. 8\nsuc\n45D\nAGC\nAv A\n\n49.¢\nAa. A\n\nv0.9\n\ntotaly = 3 poges\n\n@/s",
+  "processing_duration_ms": 2068,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5838235294117647,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:43:07.311885Z",
+  "language": "en"
+}

@@ -1,0 +1,86 @@
+{
+  "synthetic": [
+    {
+      "induced_skew": 0,
+      "estimated_angle": 0.0,
+      "before": {
+        "length": 162,
+        "confidence": 0.9544,
+        "cer": 0.0062
+      },
+      "after": {
+        "length": 162,
+        "confidence": 0.9544,
+        "cer": 0.0062
+      }
+    },
+    {
+      "induced_skew": 5,
+      "estimated_angle": 5.0,
+      "before": {
+        "length": 163,
+        "confidence": 0.8812000000000001,
+        "cer": 0.0497
+      },
+      "after": {
+        "length": 162,
+        "confidence": 0.9404,
+        "cer": 0.0062
+      }
+    },
+    {
+      "induced_skew": 10,
+      "estimated_angle": 10.0,
+      "before": {
+        "length": 104,
+        "confidence": 0.6635294117647059,
+        "cer": 0.4596
+      },
+      "after": {
+        "length": 162,
+        "confidence": 0.9540000000000001,
+        "cer": 0.0062
+      }
+    },
+    {
+      "induced_skew": 15,
+      "estimated_angle": 15.0,
+      "before": {
+        "length": 0,
+        "confidence": 0.0,
+        "cer": 1.0
+      },
+      "after": {
+        "length": 162,
+        "confidence": 0.9408,
+        "cer": 0.0062
+      }
+    }
+  ],
+  "real_page": [
+    {
+      "induced_skew": 5,
+      "estimated_angle": 5.5,
+      "before": {
+        "length": 44,
+        "confidence": 0.6416666666666667
+      },
+      "after": {
+        "length": 53,
+        "confidence": 0.4925
+      }
+    },
+    {
+      "induced_skew": 10,
+      "estimated_angle": 10.5,
+      "before": {
+        "length": 0,
+        "confidence": 0.95
+      },
+      "after": {
+        "length": 51,
+        "confidence": 0.4923809523809524
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "buckets": {
+    "teacher_mark_exceeds_exact_matches": 29,
+    "teacher_mark_below_exact_matches": 8,
+    "teacher_mark_equals_exact_matches": 13
+  },
+  "teacher_mcq_total": 569.0,
+  "teacher_exact_matches": 550,
+  "leniency_gap": 19.0
+}

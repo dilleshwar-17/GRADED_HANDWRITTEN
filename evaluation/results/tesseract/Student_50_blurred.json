@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_50",
+  "original_image_id": "ee0f38450ffd5e97",
+  "condition": "blurred",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": ">\n\naaqapnur NY”\n(ie | ,\n\noS\nCHOP CPC FOV PKA pr pg nern PD\n\nAL |\nfo.\n17.\nThe\nco\nho.\n{Ars\n13 _\nG_\n20]\n2\n\n22,\n\nUs\n\nSupervised learning is a type of machine. imag ages\n\nthat used lobeld ‘labled dota te tramm qn order “to\nqentify vdatonshrp Between wwe pendant vavrables amd\n\nredick depen dant vawiavles,\nTink unedel ML 7s wok accurate, T Hank trad Hre\ndaka What ts used to train the wo del ts wrong ov\n=m balanced -\nChallanges of wmadnive learning -\n» Data colledrions: dala can le mipure or Forge wrowgl\nand we have fo clean wissin Values awd outlier\n» Picking algorsty ve » choost ng Algor s Haun that best Frt\nYour case can be havd. @",
+  "processing_duration_ms": 4316,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5293893129770992,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:54:16.075782Z",
+  "language": "en"
+}

@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_47",
+  "original_image_id": "e83bb57e515efe89",
+  "condition": "dark",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "HCG\nLi WP\naije\n31D\na ||\n5.| ¢\n& 1D\n+|/ 8\n23, (Mes\n4} dD\nio 1D\nny | B\noe\n318\nay | Cc\nie | &\nwt Cc\n14/8\nan\n20 he\n|\n\ndrok requced bot. capt esr] outer do\n\n2\\. | Queers omit on aleprtiny Fok\n| Sega ved le \"y 6 ‘ii quater ond Hon He answer,\n\nHoan tLe voodle} 5 acts [ree a feooker ; the teacher gee\n\n| Tren He wvvck| short ba Yeo He pollenn oud predic} or give He outpub,",
+  "processing_duration_ms": 2984,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.39456521739130435,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:53:13.824609Z",
+  "language": "en"
+}

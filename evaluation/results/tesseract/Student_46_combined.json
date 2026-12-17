@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_46",
+  "original_image_id": "e7416006be0b9be0",
+  "condition": "combined",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "ie\n\nNrsiey all gues Ajo\n\n}.|9, AML of the men jianed\nPi a ae lagi\n\n2. |9, AN of The mew timed .\nL,, QR. regression\n\n5, | fy, Den 50M Aves:\n\n6] A, Vero:\n\n4, @-, one\n\n21 A, os chovd”\n9. Ic, Weer p)ones:\nlo | 6, Mean.\n\n4].\n\nB ayeal number -\n\nEe C, Feature Selec\\ww.\n\nDade . Cpe @",
+  "processing_duration_ms": 3090,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.5480882352941177,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:53:07.726034Z",
+  "language": "en"
+}

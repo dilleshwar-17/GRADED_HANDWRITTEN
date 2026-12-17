@@ -1,0 +1,15 @@
+{
+  "student_id": "Student_44",
+  "original_image_id": "d92dfd9886e1363f",
+  "condition": "blurred",
+  "preprocessing_configuration": "none",
+  "recognition_approach": "tesseract",
+  "model_identifier": "tesseract-5.5.3",
+  "recognized_text": "0. ro\n\n>. Dallier detector 15 Me process of cepwwrey old twdata tn o¥dey to\nsenna Bo arcane of wall and adoeverns Ha sunetnerens Sale .0 dak. ©",
+  "processing_duration_ms": 2461,
+  "api_cost_estimate": 0.0,
+  "confidence_score": 0.455,
+  "error_information": null,
+  "execution_timestamp": "2026-12-14T12:52:27.756751Z",
+  "language": "en"
+}
