@@ -73,3 +73,10 @@ data/pending/
 
 # Tessdata (downloaded)
 tessdata/
+
+# Large generated evaluation images
+evaluation/images/
+
+# Large temporary files
+tmp_student1_p1.png
+*.png
